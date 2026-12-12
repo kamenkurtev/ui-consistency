@@ -20,12 +20,14 @@ change from it.
   handed you this skill says about its links and paths. That part is not done until the
   file is opened or the skill invoked.
 - **Make a task list of three tasks before step 1**, in the harness's task
-  list: this phase's checklist, `ui-consistency:implementing` and
+  list: the checklist written (*7. What comes out*), the change made with
+  `ui-consistency:implementing`, and the change checked with
   `ui-consistency:verifying`.
-- Mark a task done only once its checklist is written or its skill was invoked;
-  otherwise keep it open and say why in the change's report.
-- If the harness has no task list, write the list at the head of the checklist
-  (*7. What comes out*), started now.
+- Mark a task done only once what it names is done — the checklist written, or
+  the skill invoked and its steps run; otherwise keep it open and say why in the
+  change's report.
+- If the harness has no task list, write the list at the head of the
+  checklist's file (*7. What comes out*), created now.
 
 ## 1. The change this phase takes
 

@@ -204,9 +204,9 @@ flowchart LR
 ```
 
 Before step 1 a small change makes a task list of three, its checklist,
-`implementing` and `verifying`, and none is marked done until its checklist is
-written or its skill invoked. It reads about ten project files and ten searches before
-`implementing`, and about twenty-five of each for the whole change, the checks
+`implementing` and `verifying`, and none is marked done until what it names is
+done: the checklist written, or the skill invoked and its steps run. It reads
+about ten project files and ten searches before `implementing`, and about twenty-five of each for the whole change, the checks
 included; each agent is given the budget left and reports its own count, and
 past fifty it is no longer a small change. It skips every position the change
 does not touch, the plan, and
@@ -214,7 +214,8 @@ the stop for a yes. It never skips the proof that a search can see, the order,
 or the check, whose proof is one plant at a changed position, once for the
 change. It is run by an agent that did not write the change; where the harness
 starts an agent only when the person asks and nobody did, the author invokes
-`verifying` and runs its steps, the plant included, and says so. A new component in a page's own
+`verifying` and runs its steps, the plant included, and says so. A new
+component in a page's own
 files that the request did not name with its place is asked about first; one that would live
 outside the pages it names sends the work to `finding-patterns`. The checklist
 names the pages still writing a position the old way, and the change leaves them
