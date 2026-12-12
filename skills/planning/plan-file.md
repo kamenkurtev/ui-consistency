@@ -89,7 +89,7 @@ with the result, since nothing else keeps it.
       2. Report the page ready for its check. Whoever dispatched this task
          sends it to the checker of its kind — the one agent with
          `ui-consistency:verifying` kept for every page of this kind, started at
-         the first, never the one that wrote it or the one shown the planted
+         the first, not the one that wrote it or the one shown the planted
          copy — or, where the running process has each task reviewed, to that
          reviewer, with this checklist and `ui-consistency:verifying` in its
          brief; and sends back what it reports. Fix that.

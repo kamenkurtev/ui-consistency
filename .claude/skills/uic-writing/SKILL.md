@@ -42,6 +42,7 @@ Anthropic's skill authoring guide (https://platform.claude.com/docs/en/agents-an
 - Name the scope a rule covers — *every page*, *each line of the checklist* — where it holds beyond the item in front of it: the current models read an instruction literally and do not carry it to the next item.
 - Write what holds through a task as a standing instruction — *re-read the checklist before every page*, not *re-read the checklist*: Claude Code does not load a skill again on later turns (https://code.claude.com/docs/en/skills, *Skill content lifecycle*).
 - Write an exception as its own line, its condition first — *If …, …* — never as a clause inside the rule it limits.
+- Write *never* only for a rule that no line of the same skill makes an exception to; state one that has an exception plainly, the exception on its own line: the current models read *never* as absolute (the Fable 5.2 page of the prompting guide).
 - Fix a line that reads two ways by rewriting it, and two lines that disagree by rewriting the pair, rather than by adding a clause beside them.
 - Ask for what was done and what settled it, never for the reasoning written out: the current models may decline a request to write out their reasoning (the Fable 5.1 and Opus 5 pages of the prompting guide).
 - Have a check note every finding, the uncertain ones included, and filter in a step of its own: a check told to report only what matters finds less (the Sonnet 5 and Opus 4.8 pages).
@@ -50,7 +51,7 @@ Anthropic's skill authoring guide (https://platform.claude.com/docs/en/agents-an
 
 - Frontmatter, title, `## Overview` in one or two sentences, then the steps in order.
 - Under 500 lines, as the authoring guide asks.
-- As short as what it asks allows, with no number of characters to meet: every word is paid for each time the skill loads, and after compaction Claude Code re-attaches only the beginning of each invoked skill, within a budget they share, past which the oldest is dropped whole (https://code.claude.com/docs/en/skills, *Skill content lifecycle*).
+- As short as what it asks allows, with no number of characters to meet: every word is paid for each time the skill loads, and after compaction Claude Code re-attaches the first 5,000 tokens of each invoked skill, most recent first, within 25,000 tokens they share, and drops whole the oldest past that (https://code.claude.com/docs/en/skills, *Skill content lifecycle*).
 - Put the instructions that matter most near the top: the beginning is what compaction keeps.
 - Keep in it what every run of the skill needs.
 - Move what only one case of the work needs to a reference file, linked from that case's step: the file costs nothing until that step opens it.
