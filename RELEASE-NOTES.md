@@ -8,6 +8,11 @@ in this repository.
 
 ## Unreleased
 
+- A fix or a small change to a page starts with a task list of three tasks:
+  its checklist, `implementing` and `verifying`. Each is marked done only once
+  it ran, so the check no longer drops off after `adjusting`. Where nobody
+  asked for an agent, the author invokes `verifying` and runs its steps, the
+  plant included, instead of only reading its own diff (#493).
 - A person who answers the questions only by leaving them to the agent — "you
   decide", "go with your suggestions" — has answered them, not the plan: the
   plan is still shown and waits for its yes. Only saying to build without

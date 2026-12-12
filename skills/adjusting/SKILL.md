@@ -19,6 +19,13 @@ change from it.
   carrying out sends you to it, never before** — whatever the request that
   handed you this skill says about its links and paths. That part is not done until the
   file is opened or the skill invoked.
+- **Make a task list of three tasks before step 1**, in the harness's task
+  list: this phase's checklist, `ui-consistency:implementing` and
+  `ui-consistency:verifying`.
+- Mark a task done only once its checklist is written or its skill was invoked;
+  otherwise keep it open and say why in the change's report.
+- If the harness has no task list, write the list at the head of the checklist
+  (*7. What comes out*), started now.
 
 ## 1. The change this phase takes
 
@@ -143,7 +150,8 @@ reference — and the theme entries it uses.
 
 - **Start the agents the check takes, as `ui-consistency:verifying` names them
   in *Never the author*.**
-- A small change has no plan whose yes asks for them. If the harness starts an
-  agent only when the person asks and they did not ask for the check, or they
-  said to start no agent, run `ui-consistency:verifying` on the change yourself
-  and say so.
+- A small change has no plan whose yes asks for them.
+- If the harness starts an agent only when the person asks and they did not ask
+  for the check, or they said to start no agent, invoke
+  `ui-consistency:verifying` and run its steps on the change yourself, the plant
+  included, and say so.
