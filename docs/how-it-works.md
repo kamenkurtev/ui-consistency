@@ -214,8 +214,7 @@ the stop for a yes. It never skips the proof that a search can see, the order,
 or the check, whose proof is one plant at a changed position, once for the
 change. It is run by an agent that did not write the change; where the harness
 starts an agent only when the person asks and nobody did, the author invokes
-`verifying` and runs its steps, the plant included, and says so. A new
-component in a page's own
+`verifying`, runs its steps and says so. A new component in a page's own
 files that the request did not name with its place is asked about first; one that would live
 outside the pages it names sends the work to `finding-patterns`. The checklist
 names the pages still writing a position the old way, and the change leaves them

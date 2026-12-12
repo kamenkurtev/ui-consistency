@@ -155,5 +155,5 @@ reference — and the theme entries it uses.
 - A small change has no plan whose yes asks for them.
 - If the harness starts an agent only when the person asks and they did not ask
   for the check, or they said to start no agent, invoke
-  `ui-consistency:verifying` and run its steps on the change yourself, the plant
-  included, and say so.
+  `ui-consistency:verifying` and run its steps on the change yourself, and say
+  so.
