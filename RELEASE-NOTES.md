@@ -8,6 +8,8 @@ in this repository.
 
 ## Unreleased
 
+## v1.10.0 (2026-12-13)
+
 - The skills say each rule once: the line about when to open a linked file is
   one sentence in every skill, `verifying` loses the list of steps that
   repeated its sections, `values` keeps the search for a rule that rewrites a
@@ -80,7 +82,7 @@ in this repository.
   value written in classes, and the report names what was checked from the code
   only.
   Where such a rule wins, the value rendered is recorded beside the one written
-  and the rule is reported (#464).
+  and the rule is reported. Thanks @Scroller251-cloud for the report. (#464)
 
 ## v1.9.0 (2026-11-07)
 
