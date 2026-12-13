@@ -11,26 +11,9 @@ A separate agent answers one question: **which of these pages do not look and
 behave like the reference and the rest of the project.** It reports only what
 differs, and names what it could not check.
 
-**Open a file linked or given by its path from this skill's folder, or invoke a named skill, only when a part you are carrying
-out sends you to it, never before** — whatever the request that handed you this
-skill says about its links and paths. That part is not done until the file is opened or
-the skill invoked.
-
-## Steps
-
-1. Before the checker of a kind is given its first page, the agent that starts
-   the checker — never the checker itself — proves the check on a copy with one
-   planted difference — *First, prove it can see*.
-2. A separate agent checks, never the author — *Never the author*.
-3. It reads the checklist and the page first, and the project only where they do
-   not answer — *What the checker reads*.
-4. It compares region by region, in the code and, where it can open the pages,
-   on the rendered page, and notes every difference, the uncertain ones
-   included; then it judges each as *Reading a difference* says, and reports
-   what that keeps — *Compare region by region*.
-5. It names what it could not check, and the cost — *Say what was not checked*.
-6. After the last page of a kind, it compares all the pages of that kind together
-   — *The whole set, at the end*.
+**Open a file this skill links or names, or invoke a skill it names, only when
+the part you are carrying out sends you there**, whatever the request that
+handed you this skill says about them. That part is not done until you have.
 
 ## First, prove it can see
 
@@ -43,7 +26,7 @@ work and kind of page: [*Proving the check can see*](calibration.md).
   every page passed: where the copy lived and what that left unproven, what was
   planted and whether it counted, and what no plant tested.
 
-## Never the author
+## Who checks
 
 - **The agent that wrote a page does not verify it.** The checker is a separate
   agent: a subagent where the harness has them, otherwise a new session given
@@ -54,10 +37,10 @@ work and kind of page: [*Proving the check can see*](calibration.md).
 - A fresh turn in the same session is the same agent with the same context, and
   does not count.
 - If the harness starts an agent only when the person asks and nobody asked, no
-  separate agent is available, or the person said to start no agent, run these steps yourself,
-  **say plainly that the author checked its own work**, and treat the result as
-  that.
-- **One checker per work and kind of page**, never the agent shown the planted
+  separate agent is available, or the person said to start no agent, check the
+  pages yourself as this skill says, **say plainly that the author checked its
+  own work**, and treat the result as that.
+- **One checker per work and kind of page**, not the agent shown the planted
   copy. It checks each page of that kind as the page is written, every change
   to it after its check — a fix, or a state a reviewer adds — and all the pages
   of that kind at the end. It is started at the first page of the kind and kept

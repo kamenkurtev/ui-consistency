@@ -8,6 +8,12 @@ in this repository.
 
 ## Unreleased
 
+- The skills say each rule once: the line about when to open a linked file is
+  one sentence in every skill, `verifying` loses the list of steps that
+  repeated its sections, `values` keeps the search for a rule that rewrites a
+  value where no page can be opened in a file of its own, read only in that
+  case, and a rule another line makes an exception to no longer says *never*.
+  What an agent does is the same (#495).
 - A fix or a small change to a page starts with a task list of three tasks:
   its checklist, `implementing` and `verifying`. Each is marked done only once
   it ran, so the check no longer drops off after `adjusting`. Where nobody

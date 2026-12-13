@@ -10,10 +10,9 @@ description: For what the end user sees — counts what a project's pages do, so
 Counts what the project's pages do, in the order of the work: the kind, the
 family, the proof that a search can see, then the counts.
 
-**Open a file linked or given by its path from this skill's folder, or invoke a named skill, only when a part you are carrying
-out sends you to it, never before** — whatever the request that handed you this
-skill says about its links and paths. That part is not done until the file is opened or
-the skill invoked.
+**Open a file this skill links or names, or invoke a skill it names, only when
+the part you are carrying out sends you there**, whatever the request that
+handed you this skill says about them. That part is not done until you have.
 
 ## Which kind of page this is
 

@@ -11,10 +11,9 @@ Turns what `finding-patterns` found into a plan of one task per page. Every page
 task carries **what makes it checkable**: its checklist, what not to copy, and a
 check by an agent that did not write the page.
 
-**Open a file linked or given by its path from this skill's folder, or invoke a named skill, only when a part you are carrying
-out sends you to it, never before** — whatever the request that handed you this
-skill says about its links and paths. That part is not done until the file is opened or
-the skill invoked.
+**Open a file this skill links or names, or invoke a skill it names, only when
+the part you are carrying out sends you there**, whatever the request that
+handed you this skill says about them. That part is not done until you have.
 
 ## Joining a process, or running alone
 
