@@ -10,10 +10,9 @@ description: For what the end user sees — counts what a project's pages do, so
 Counts what the project's pages do, in the order of the work: the kind, the
 family, the proof that a search can see, then the counts.
 
-**Open a file linked or given by its path from this skill's folder, or invoke a named skill, only when a part you are carrying
-out sends you to it, never before** — whatever the request that handed you this
-skill says about its links and paths. That part is not done until the file is opened or
-the skill invoked.
+**Open a file this skill links or names, or invoke a skill it names, only when
+the part you are carrying out sends you there**, whatever the request that
+handed you this skill says about them. That part is not done until you have.
 
 ## Which kind of page this is
 
@@ -119,6 +118,11 @@ must find what the reference writes.
   files.
 - **A missing prop is not yet a deviation.** The theme or one of the project's
   wrappers may set it already.
+- **A value written in a member's classes is not yet what renders.** Before
+  counting it, check it against what one member renders, or where no page can
+  be opened, against the rules that can override it, searched once for the
+  whole family, as `ui-consistency:values`, *Every subject: the same rules*,
+  says.
 - **Search for the exact name.** A container whose name starts with the
   component's once turned 18 uses into 25.
 - **If the task adds a position no member has** — a second control, a control

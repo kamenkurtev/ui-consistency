@@ -1,24 +1,29 @@
 # Proving the check can see
 
-**Read when:** dispatching a check — the calibration task of a plan, the check of
-a page task, or a small change. It is the dispatcher's: a checker handed a page
-does not read it.
+**Read when:** starting a check — the calibration task of a plan, the check of a
+page task, or a small change. It is for the agent that starts the checker: a
+checker handed a page does not read it.
 
 Before the checker of a kind is given its first page, show another agent, given
 the same brief, **a copy of the reference with one role deliberately written
 differently** — a different size on a button, a literal instead of a theme
 value, its own error message instead of the shared helper.
 
-- **The one that plants is not the one that looks.** The dispatching agent — or
-  the author — makes the copy.
+- **The one that plants is not the one that looks.** The agent that starts the
+  checker — or the author — makes the copy.
 - Tell that agent only that the copy differs from the checklist somewhere —
   never what or where — and not to open the original the copy was made from. An
   agent that plants and checks in one context proves only that it can find what
   it just wrote.
-- **Where the copy lives decides what it proves.** In a git repository, make it
-  a temporary worktree in a newly created directory outside the checkout, and
-  remove it afterwards: imports, the theme and child components resolve, so the
-  calibration proves what needs the project.
+- **Plant at a position a line of the checklist carries, and tell the agent
+  shown the copy to recount no line**: the plant is found against the line as
+  written, and every file it opens counts in the work's cost.
+- **Where the copy lives decides what it proves.** In a git repository, copy
+  the tracked files, with their uncommitted edits, into a newly created
+  directory outside the checkout, with no repository in it, and remove it
+  afterwards: imports, the theme and child components resolve, so the
+  calibration proves what needs the project. A worktree shows the plant in its
+  status, and a commit in its history.
 - Outside a git repository, copy the reference alone into a newly created
   temporary directory. It proves only what one file shows: a class, a literal,
   which helper is called.
@@ -49,15 +54,15 @@ value, its own error message instead of the shared helper.
 - **A plant counts only when the checker names it as a difference of the page**,
   against the checklist or the family. Found by comparing the copy with its
   original, or reported as something the reference does too, it does not count.
+- **Judge every other difference the agent shown the copy reports** as you
+  would the checker's ([SKILL.md](SKILL.md), *Reading a difference*): one the
+  change made goes to its author; one the file had before is reported apart, as
+  *True, but not this task's*.
 - If the planted difference is not reported, the check is blind for that kind of
   difference. **Say so before anything is built or passed**, and name the
   difference the plant tested as unchecked in every report that check makes.
-- **Name the proof in the final report of the work, to the person**, even
-  when every page passed:
-  - where the copy lived, and what that left unproven;
-  - what was planted, and whether it counted;
-  - what no plant tested: *a copy in the brief, one file only; the plant was a
-    heading's weight, counted; nothing tested sizes, scrolling or the words.*
+- **Name the proof in the final report of the work**, as [SKILL.md](SKILL.md),
+  *First, prove it can see*, says.
 
 ## A refactor
 
@@ -69,10 +74,10 @@ as unproven.
 
 - Where the running process sends each task to a reviewer that did not write it,
   put the checklist and `ui-consistency:verifying` into that reviewer's brief,
-  and dispatch no second checker for the tasks. One checker of the kind still
+  and start no second checker for the tasks. One checker of the kind still
   compares all its pages at the end.
 - Calibrate with the same brief. Plant a type role with only part of its bundle
   set — the weight changed, the typeface left as it was: the kind of difference
   a general review passes.
-- If the reviewer misses the plant, its check is blind to it: dispatch a
-  separate checker again.
+- If the reviewer misses the plant, its check is blind to it: start a separate
+  checker again.

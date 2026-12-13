@@ -51,14 +51,22 @@ phases:
    the nearest one and says so, and reads it top to bottom and left to right:
    the holders, the components in each, how each is written, how forms validate
    and errors are shown. Then it searches how the other pages reuse those pieces.
-   Values come from your theme. Where your project disagrees with itself it
+   Values come from your theme, read where they render: on one page opened in
+   a browser, or, where none can be opened, in every rule that can outrank them
+   — the stylesheets, the theme's own rules, the shared pieces' — in each state
+   the page renders. Where your project disagrees with itself it
    decides by a written order and tells you what settled it, with the numbers.
 2. **Plan.** One task per page, each carrying its checklist and what not to copy
    from the reference. It shows you the plan and waits for a yes.
 3. **Implement.** One page at a time, from the checklist, in a fresh context.
 4. **Verify.** A separate agent compares each page with the reference, region by
-   region, and then all the pages together. Before it checks any page, the check
-   is proved to catch a difference planted on purpose.
+   region — on the rendered pages too, where they can be opened — and then all
+   the pages together. Before it checks any page, the check
+   is proved to catch a difference planted on purpose. Where no separate agent
+   can be started, the author checks, and says so.
+
+Each phase, and the order that settles a choice, is drawn in
+[docs/how-it-works.md](docs/how-it-works.md).
 
 A new page with nothing close enough to follow gets its shape agreed with you
 first, in words, as a tree of your own components. It is drawn, with your
@@ -155,7 +163,8 @@ The agent picks them up on its own. You don't need to name them.
 - **adjusting** — a fix or a small change to pages that exist, the way the others write it
 - **planning** — one checkable task per page
 - **implementing** — one page at a time, from the checklist
-- **verifying** — a separate agent compares each page with the reference
+- **verifying** — a separate agent compares each page with the reference, or
+  the author, who says so, where none can be started
 - **design** — reads a design for the page, or agrees its shape with you in
   words; draws it only when you ask
 - **values**, **conventions**, **decisions** — called by the others when a step
@@ -172,6 +181,7 @@ the page is read. Shown here with roles; yours carries your own component names.
 ~~~~markdown
 new form page against form page (all four render the same holder and a form)
 — from <the page you named>, 4 members of 5 candidates in <your app>, read 2026-08-30
+rendered: <the page you named> opened in a browser — none
 
 - [ ] page holder — <your holder>, as its own landmark — 4 of 4, 4 files
 - [ ] title one level down, in the toolbar — 4 of 4, 4 files
@@ -191,15 +201,16 @@ means opening the page. An agent that did not write the page walks the checklist
 **Nothing is left behind.** The counts are true of the code as it was read, and
 code moves on: a file of them would be a thing to review, keep in step between
 branches, and find stale. The checklist belongs to the task and goes with it.
+Where no plan already holds it, it is written to a scratch file outside your
+working copy, so a compacted conversation does not lose it.
 
 **Plans** — when no other process wrote one, and **never in your repository**.
 Each task carries its own checklist, which is what makes it executable by
 somebody who was not in the conversation. Planning ends in one of three ways,
 and says which:
 
-1. **The work stays in one session.** The plan lives there — or, if the work
-   outlives the session, in a scratch file outside your working copy, deleted
-   when the work is done.
+1. **The work stays with us.** The plan lives in a scratch file outside your
+   working copy, beside the checklists, deleted when the work is done.
 2. **The work becomes a story for somebody else.** The plan is attached to the
    story, complete enough that a developer without the conversation or the
    checkout could implement it from the attachment alone.
@@ -270,12 +281,12 @@ the values stay your theme's.
 - **Before, not after.** An agent that reads the pattern first sets out to write
   the right page once, rather than fix it afterwards.
 - **It decides, you are not interrogated.** A written order settles what a count
-  alone cannot, and every decision is reported with what settled it. Three
-  things wait on you: the plan, before any code; a tie whose answer changes code
-  outside the task; and a new component the request did not name with its
-  place, or code extracted into one, asked with what it touches. A request that
-  says two things in one place, or leaves open what a page shows, holds up only
-  that part until you answer.
+  alone cannot, and every decision is reported with what settled it. Four
+  things wait on you: the plan, before any code; a request that says two things
+  in one place, or leaves open what a page shows, which holds up only that part
+  until you answer; a tie whose answer changes code outside the task; and a new
+  component the request did not name with its place, or code extracted into
+  one, asked with what it touches.
 - **Silence is never success.** Where it could not read something, it says so.
 
 Read [docs/concept.md](docs/concept.md) for the reasoning.

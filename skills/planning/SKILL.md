@@ -11,10 +11,9 @@ Turns what `finding-patterns` found into a plan of one task per page. Every page
 task carries **what makes it checkable**: its checklist, what not to copy, and a
 check by an agent that did not write the page.
 
-**Open a file linked or given by its path from this skill's folder, or invoke a named skill, only when a part you are carrying
-out sends you to it, never before** — whatever the request that handed you this
-skill says about its links and paths. That part is not done until the file is opened or
-the skill invoked.
+**Open a file this skill links or names, or invoke a skill it names, only when
+the part you are carrying out sends you there**, whatever the request that
+handed you this skill says about them. That part is not done until you have.
 
 ## Joining a process, or running alone
 
@@ -55,6 +54,7 @@ the skill invoked.
 - the checklist for that page, in the task itself — it is short on purpose, and
   a path is no use to somebody who does not have the checkout;
 - the path of the reference;
+- `ui-consistency:implementing`, named as the skill that writes the page;
 - what is **particular to the reference** and must not be copied;
 - the reused pieces and theme values this page must use;
 - the three steps of a page task, written out as in [*The plan*](plan-file.md),
@@ -69,8 +69,15 @@ the skill invoked.
 - For a new page or a refactor, show the plan, with the checklists its tasks
   carry and the proposals `finding-patterns` made, and **wait for the user's
   yes** before any code.
-- If the person gave the yes in advance, before the plan was shown, it is the
-  plan's yes: show the plan and go on to *How the phase ends* without waiting.
+- **The plan shown names every agent the work will start** — each page's, the
+  one shown the planted copy, the checker of each kind of page — so the yes to
+  it, one given in advance included, asks for them.
+- If the person said to build without waiting for the plan, that is the plan's
+  yes, given in advance: show the plan and go on to *How the phase ends*
+  without waiting.
+- If the person answered the questions you asked only by leaving them to you
+  ("you decide", "go with your suggestions"), they answered those, not the
+  plan: show the plan and wait for its yes.
 - Show a drawing only if a person asked for one (`ui-consistency:design`,
   step 4).
 - If the person changes a page's shape at this stop, it goes back to
@@ -102,17 +109,23 @@ the skill invoked.
 In one of three ways, **chosen and said in one line**: *ending 2 — this becomes
 a story for another developer.*
 
-1. **The work stays with us.** The tasks live in the session.
-   - If the work outlives the context and the plan must survive on disk, write it
-     to a file outside the working copy, in the scratch location the harness
-     gives, and delete it with the work.
-   - Then `ui-consistency:implementing`, and start the agents it names without
-     waiting to be asked: asking for the work asks for them.
+1. **The work stays with us.** Write the plan into the file `finding-patterns`
+   wrote the checklists to, outside the working copy, and delete it with the
+   work.
+   - If they were written to none, write the plan to a new file, in a newly
+     created directory in the scratch location the harness gives, or in the
+     system's temporary directory, and say its path in one line.
+   - If no write outside the working copy is allowed, keep the plan in the turn
+     and say so in one line.
+   - Then `ui-consistency:implementing`, and start the agents the plan's yes
+     asked for.
 2. **The work becomes a story for somebody else.** Attach the plan and what the
    implementation needs to the story.
    - It is finished when a developer who was not in the conversation, without the
      checkout open, could implement it from the attachment alone
      ([*The plan*](plan-file.md), *The story*).
+   - Delete the file `finding-patterns` wrote the checklists to, once the story
+     holds them.
 3. **Another process is already running.** The tasks went into its plan, in its own
    task headings and status marks; no second document. Its loop executes them.
 

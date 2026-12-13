@@ -45,7 +45,8 @@ did not name with its place, or code extracted into one.
   copy, and a check by a separate agent; stops for a yes.
 - **implementing** — one page per task in a fresh context, from the checklist.
 - **verifying** — a separate agent compares each page with the reference region
-  by region, with a check first proved to catch a planted difference.
+  by region, with a check first proved to catch a planted difference; where none
+  can be started, the author does, and says so.
 - **design** — reads the design for a page where there is one; where there is
   none and no page is near enough to follow, agrees the page's shape in words, as
   a tree of the project's own pieces. Matches a design's values to the theme,
@@ -55,7 +56,7 @@ did not name with its place, or code extracted into one.
 - **values**, **conventions**, **decisions** — what the phases call when a step
   needs them: the project's theme, spacing, type and elements; how to count what
   its pages do and tell a convention from a habit; and the order that settles a
-  choice, with the three things that wait on a person.
+  choice, with the four things that wait on a person.
 - **accessibility** — optional: contrast, focus, reach without a mouse, a field
   and its label, text alternatives, target size and structure, each reported
   separately, measured against a standard only when somebody asks for it or the
@@ -79,9 +80,8 @@ file of the project is opened.
 Nothing. A plan, when no other process wrote one, lives as long as the work and
 never in the repository. Planning ends in one of three ways, and says which:
 
-1. **The work stays with us.** The plan lives in the session — or, if the
-   work outlives it, in a scratch file outside the working copy, deleted when the
-   work is done.
+1. **The work stays with us.** The plan lives in a scratch file outside the
+   working copy, beside the checklists, deleted when the work is done.
 2. **The work becomes a story for somebody else.** The plan is attached to the
    story, complete enough that a developer who was not in the conversation, and
    does not have the checkout, implements it from the attachment alone.

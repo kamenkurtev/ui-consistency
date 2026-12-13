@@ -6,10 +6,9 @@ against it (`implementing`) or walking it (`verifying`).
 A checklist is **the page's own tree turned into questions, in the order the
 page is read.**
 
-- It belongs to the task: put it into the task in the plan, or into the document
-  the process already running keeps.
-- Where there is neither, it lives in the turn and goes with it.
-- **Write nothing measured to a file that outlives the work.**
+- Where it is written is `finding-patterns` step 8: a file outside the working
+  copy, which `planning` writes its plan into and which is deleted with the
+  work. Write nothing measured to a file that outlives the work.
 
 ## Contents
 
@@ -23,11 +22,14 @@ page is read.**
 ````markdown
 <page> against <kind> (<what decided the kind>) — from <reference>, <n> members
 of <m> candidates in <the bound>, read <date>
+rendered: <the member opened, in what state; or each tool tried to open one,
+by name, what came of it, and the rules that style its values searched> —
+<each value that renders other than written, with the rule and the positions it reaches; or none>
 
 - [ ] <role> — <the project's piece>, <how it is written> — <what settled it>
 - [ ] <role> — <the project's piece>, <how it is written> — <what settled it>
-- [ ] not copied from <reference>: <what is particular to it; and anything it
-      hand-writes that the project has a shared piece for>
+- [ ] not copied from <reference>: <what only it has among the members; and
+      anything it hand-writes that the project has a shared piece for>
 ````
 
 - One line per position, in the order the page is read: the outermost holder
@@ -35,6 +37,16 @@ of <m> candidates in <the bound>, read <date>
 - In the first line, *n* is the family counted and *m* the pages considered
   before non-members were removed (`ui-consistency:conventions`, *Which pages
   are the family*).
+- **The second line is `finding-patterns` step 6's reading of what the family
+  renders** (`ui-consistency:values`, *Every subject: the same rules*). Fill it
+  before any line that takes a value from classes.
+- If no page could be opened, the second line names each tool tried, by name,
+  and what came of it, or that your tools have none that opens a page; then the
+  rules that style its values searched. It says the values below were checked
+  from the code only.
+- A second line that names neither a member opened nor that lookup is not
+  filled: do step 6 first.
+- If the members write no value in classes, the second line says so.
 - A line's own count is over that position in the members — *4 of 4* pages, or
   *8 of 8* fields where each page has two. **A line whose region has a family of
   its own carries that count instead** — `ui-consistency:conventions`,
@@ -46,6 +58,7 @@ An example, filled in:
 returns against list page (all five render a toolbar and a table of rows, and
 src/pages keeps them together) — from orders, 4 members of 5 candidates in the
 app, read 2026-09-17
+rendered: orders opened, with its filter pane open, in light and dark — none
 
 - [ ] page holder — the shared page holder, as its own landmark — 4 of 4, 4 files
 - [ ] toolbar in the header, title one level down — 4 of 4, 4 files
@@ -65,8 +78,8 @@ app, read 2026-09-17
 - [ ] request failure — the shared error helper, not a new message box — 3 of 4
 - [ ] colour and spacing through the theme, on its base of 4; no literal — the
       majority, 4 of 4, 4 files
-- [ ] not copied from orders: its title text, the margin only it has, and its
-      own error box — the project has a shared error helper
+- [ ] not copied from orders: its title text, a margin none of the other 3
+      has, and its own error box — the project has a shared error helper
 ````
 
 ## Every item carries how, not whether

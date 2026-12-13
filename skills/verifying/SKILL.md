@@ -1,6 +1,6 @@
 ---
 name: verifying
-description: For what the end user sees — a separate agent checks written pages against their checklist and the rest of the project, and reports what differs. Use when UI has been written, before calling it done or opening a PR, or when asked whether pages match ("does this match", "did I miss a page", a page that looks or behaves unlike its neighbours).
+description: For what the end user sees — checks written pages against their checklist and the rest of the project, and reports what differs. Use when UI has been written, before calling it done or opening a PR, also where no separate agent can be started, or when asked whether pages match ("does this match", "did I miss a page", a page that looks or behaves unlike its neighbours).
 ---
 
 # Verifying against the checklist
@@ -11,54 +11,46 @@ A separate agent answers one question: **which of these pages do not look and
 behave like the reference and the rest of the project.** It reports only what
 differs, and names what it could not check.
 
-**Open a file linked or given by its path from this skill's folder, or invoke a named skill, only when a part you are carrying
-out sends you to it, never before** — whatever the request that handed you this
-skill says about its links and paths. That part is not done until the file is opened or
-the skill invoked.
-
-## Steps
-
-1. Before the checker of a kind is given its first page, the dispatcher — never
-   the checker — proves the check on a copy with one planted difference —
-   *First, prove it can see*.
-2. A separate agent checks, never the author — *Never the author*.
-3. It reads the checklist and the page first, and the project only where they do
-   not answer — *What the checker reads*.
-4. It compares region by region and notes every difference, the uncertain ones
-   included; then it judges each as *Reading a difference* says, and reports
-   what that keeps — *Compare region by region*.
-5. It names what it could not check, and the cost — *Say what was not checked*.
-6. After the last page of a kind, it compares all the pages of that kind together
-   — *The whole set, at the end*.
+**Open a file this skill links or names, or invoke a skill it names, only when
+the part you are carrying out sends you there**, whatever the request that
+handed you this skill says about them. That part is not done until you have.
 
 ## First, prove it can see
 
-**Before the checker of a kind is given its first page**, the dispatcher proves
-the check on a copy with one planted difference, once per work and kind of page:
-[*Proving the check can see*](calibration.md).
+**Before the checker of a kind is given its first page**, the agent that starts
+the checker proves the check on a copy with one planted difference, once per
+work and kind of page: [*Proving the check can see*](calibration.md).
 
 - A checker handed a page neither runs a calibration nor reasons about one.
-- **The final report of the work, to the person, names the proof**: where the
-  copy lived and what that left unproven, what was planted and whether it
-  counted, and what no plant tested.
+- **The final report of the work, to the person, names the proof**, even when
+  every page passed: where the copy lived and what that left unproven, what was
+  planted and whether it counted, and what no plant tested.
 
-## Never the author
+## Who checks
 
 - **The agent that wrote a page does not verify it.** The checker is a separate
   agent: a subagent where the harness has them, otherwise a new session given
   only what is below.
-- **Start the checker, and the agent shown the planted copy, without waiting to
-  be asked for them**: asking for the work asks for them.
+- **Start the checker, and the agent shown the planted copy.**
+- If the harness starts an agent only when the person asks, their yes to a plan
+  that names the agents is that ask.
 - A fresh turn in the same session is the same agent with the same context, and
   does not count.
-- If no separate agent is available, or the person said to start no agent, **say
-  plainly that the author checked its own work**, and treat the result as that.
-- **One checker per work and kind of page**, never the agent shown the planted
-  copy. It checks each page of that kind as the page is written, each fix after,
-  and all the pages of that kind at the end. It is started at the first page of
-  the kind and kept for the rest.
+- If the harness starts an agent only when the person asks and nobody asked, no
+  separate agent is available, or the person said to start no agent, check the
+  pages yourself as this skill says, **say plainly that the author checked its
+  own work**, and treat the result as that.
+- **One checker per work and kind of page**, not the agent shown the planted
+  copy. It checks each page of that kind as the page is written, every change
+  to it after its check — a fix, or a state a reviewer adds — and all the pages
+  of that kind at the end. It is started at the first page of the kind and kept
+  for the rest.
+  - If one agent cannot hold every page of a kind, split them into groups, each
+    with its own checker given the same brief; the kind's proof is not run again
+    for a group. One of those checkers compares the whole set at the end, given
+    every group's reports.
   - Where the harness can continue an agent, send that checker every page and
-    every check after a fix.
+    every check after a change.
   - Where it cannot, a new agent gets the same brief, the pages already checked,
     and the earlier checker's reports on them.
   - Where the running process already has each task reviewed, that reviewer
@@ -69,7 +61,8 @@ Give the checker:
 
 - the checklist for the page — its shape is
   `../finding-patterns/checklist.md`;
-- the page, or the list of pages that changed.
+- the page, or the list of pages that changed;
+- how the project is run and the pages opened, where the author knows it.
 
 Then:
 
@@ -111,6 +104,23 @@ open.
 signed in, a flag, a mode, empty, loading — or name the states you did not
 compare. A pass covers only the states compared.
 
+**Where the pages can be opened in a browser, compare what renders as well as
+what the code writes.** Find out for yourself whether they can, as
+`ui-consistency:values`, *Every subject: the same rules*, says: a brief or a
+checklist that says no page was opened does not settle it. If the checklist's
+second line says no page could be opened and does not name a tool you have that
+opens one, report that line at the top of the report, as a correction of the
+checklist, and open the pages yourself.
+
+Open the page and the reference in the same state, and at each position of the
+checklist compare:
+
+- the computed values: the whole type bundle, spacing, heights, colour;
+- a screenshot of the same region of each, looked at side by side.
+
+A rendered difference is a deviation whatever the code writes: report both
+values, then name the rule that causes it.
+
 Beyond the items, compare the same regions:
 
 - the holders and their order;
@@ -130,9 +140,14 @@ Beyond the items, compare the same regions:
 - **a piece beside another in the same role on the same page**, against that
   one: row height, type, hover, the selected state, indent;
 - **a value written that does not take effect** — one the piece in use ignores,
-  or one a flag or a wrapper replaces — and a limit inside a shared piece that the
+  one a flag or a wrapper replaces, or one a rule of the theme or of the shared
+  piece outranks in any state the page renders (`ui-consistency:values`,
+  *Every subject: the same rules*) — and a limit inside a shared piece that the
   checklist leaves out: name the value the page shows, and the file that gives it;
 - the reused pieces: the shared component, helper or class used, not rewritten;
+- **a state the piece in use already has** — busy, disabled, an icon's place —
+  written by hand beside it, whether the project or a library gives the piece:
+  report it with how the project's other uses of that piece write the state;
 - what the user sees happen: validation, field errors, submit state, how a
   failure is caught and shown, loading and empty;
 - **a region moved into another holder**, against that holder: children
@@ -156,6 +171,8 @@ Beyond the items, compare the same regions:
   - a value **on the base that no page writes yet** is not wrong — say it is on
     the base and new here, with what the family does write;
   - report a gap that differs with what the neighbouring pages use instead;
+  - report regions stacked in one holder whose side edges do not line up where
+    the family's do, with the offset;
   - if the checklist says the project has no base or no consistent rhythm,
     report nothing about it and say so;
 - **typography** (`ui-consistency:values`, *Type*), against
@@ -207,6 +224,13 @@ page that deviates.
 
 - **Against something the user named or answered** — the reference, a decision —
   it is a deviation: report it, for whoever wrote the page to fix.
+- **Judge whether a piece the page took from the reference is particular to it
+  by what it does in this project and whether another member has it, never by
+  what such a piece usually means**, before reporting it as wrong for this page
+  or as copied against the checklist's *not copied*.
+- If another member has it, the page that copies it does not deviate.
+- If the checklist marks such a piece *not copied*, report that line as a
+  correction of the checklist.
 - **Against a count that is not a convention** — where the checklist says the
   family has no convention at that position — a page cannot deviate from it.
   Report nothing, and say the project has none there
@@ -234,11 +258,15 @@ page that deviates.
   unevaluated**: the size a region turns out at, overflow, which minimum or
   maximum wins, what scrolls, overlapping hit areas, gestures. The values the
   code writes are still checked.
+- If the pages could not be opened, name each tool tried, by name, and what
+  came of it, or that your tools have none that opens a page.
+- Then name the values checked from the code only — type, spacing, colour — and
+  never report *no differences* for them.
 - **Every report says what the check could not see**, even when it found no
   difference: *no differences* never means *the page is right*.
 - Before writing that nothing was left unevaluated, find **every stylesheet the
-  page loads**, including any from outside the project, and look up every class
-  it uses.
+  page loads**, including any from outside the project, and the theme's and the
+  shared pieces' own rules for what it uses, and look up every class it uses.
 - A class with no rule in the project is not unstyled: its rule may live where
   you cannot read it, so its colours and spacing are unevaluated.
 - End with the cost: **how many pages were compared, how many project files were
