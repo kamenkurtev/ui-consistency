@@ -49,6 +49,9 @@ handed you this skill says about them. That part is not done until you have.
      before any page that uses it.
 3. **One task per page.**
 
+**A page added to the work later** gets its checklist from
+`ui-consistency:finding-patterns`, and its task here, before any of its code.
+
 ## What every page task carries
 
 - the checklist for that page, in the task itself — it is short on purpose, and
@@ -69,6 +72,8 @@ handed you this skill says about them. That part is not done until you have.
 - For a new page or a refactor, show the plan, with the checklists its tasks
   carry and the proposals `finding-patterns` made, and **wait for the user's
   yes** before any code.
+- **Show every *left out* line of every checklist together**, beside the plan,
+  as what the user will not see, with who decided each.
 - **The plan shown names every agent the work will start** — each page's, the
   one shown the planted copy, the checker of each kind of page — so the yes to
   it, one given in advance included, asks for them.

@@ -26,6 +26,13 @@ body:
     validations:
       required: true
   - type: textarea
+    id: skills
+    attributes:
+      label: Which skills were loaded
+      description: The plugin's skills the agent loaded for this page, in order, as far as you can tell — or that none was.
+    validations:
+      required: false
+  - type: textarea
     id: other-pages
     attributes:
       label: What the other pages do

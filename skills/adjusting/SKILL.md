@@ -36,6 +36,11 @@ change from it.
 - **The pages it writes are the ones the request names.** Find the pages of a
   part of the workspace it names — a section, an app — by their folder or
   route, never by measuring pages.
+- **If the request names a change inside a shared piece**, the piece is what it
+  writes, and stands where a page does in every step below — as asked
+  (`ui-consistency:decisions`, *The order*, level 1). Read that position on the
+  pages that use it, and name them: each one shows the change, and none of
+  their own files is written.
 - A new page, or a refactor that changes which pieces pages are built from, is
   not this phase: size it in `ui-consistency:finding-patterns`, step 0.
 
@@ -111,11 +116,13 @@ reference — and the theme entries it uses.
 
 ## 6. What it may write
 
-- The pages the request names, and nothing outside them.
+- The pages or the shared piece the request names, and nothing outside them.
 - **A page is the page with the files only it uses** — its own strings, its
   own styles, its own panels — the same unit `ui-consistency:conventions`,
   *Which pages are the family*, counts as one member.
 - A file anything else imports is outside it, however close it sits.
+- If the request names that file, it is inside, as asked (*1. The change this
+  phase takes*).
 - **If the change needs a new component in a page's own files** that the
   request did not name with its place, ask before creating it, with the numbers
   (`ui-consistency:decisions`, *When to ask anyway*), and stay in this phase.
@@ -132,8 +139,13 @@ reference — and the theme entries it uses.
   line each, with what settled them.
 - Its first line says which positions and which pages it covers, so nothing
   reads it as the checklist for a whole page.
+- **Write each line as `../finding-patterns/checklist.md` says** — the
+  project's piece, how it is written, what settled it; a state, a *left out*
+  role, a rule applied in several places and a line a person changes in the
+  forms it gives.
 - **A line that cites a reference copies what the reference writes there from
-  its file** — every property at that position, never a summary from memory.
+  its file**, naming the file and the place — every property at that position,
+  never a summary from memory.
 - **Write it to a file outside the working copy**, in a newly created directory
   in the scratch location the harness gives, or in the system's temporary
   directory; say its path in one line, and delete it once the change has passed
@@ -149,6 +161,9 @@ reference — and the theme entries it uses.
 
 ## Then
 
+- If the change goes into a story for somebody else rather than into code,
+  attach the checklist to the story as `../planning/plan-file.md`, *The story*,
+  says: the change and its check go with it.
 - Make the change with `ui-consistency:implementing`, from the checklist.
 - **Start the agents the check takes, as `ui-consistency:verifying` names them
   in *Who checks*.**

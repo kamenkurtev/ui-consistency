@@ -8,6 +8,16 @@ in this repository.
 
 ## Unreleased
 
+- A checklist is checked against what the request names: a line that rests on
+  a reference names its file and place, the checker is given the request and
+  the person's decisions, and a wrong line comes back as the old line, the new
+  line and what showed it. A role the page will not have is a *left out* line,
+  shown with the plan. States, a page that runs only on a device, a piece that
+  draws in its own encapsulated tree and what only rendering shows each get
+  their own lines. A change inside a shared piece the request names is a small
+  change to it. The person hears when a check starts and when it reports, and a
+  report of a page that came out wrong asks which skills were loaded (#499).
+
 ## v1.10.0 (2026-12-13)
 
 - The skills say each rule once: the line about when to open a linked file is
