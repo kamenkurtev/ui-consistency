@@ -30,7 +30,8 @@ a role over the whole family, then *which way* over the members that have it
      [*A plan written before this work began*](earlier-plan.md).
    - *As asked* covers only what the request says. How it is done — the piece,
      its variant, its values — goes on down the order.
-   - If the request says two things at one position:
+   - If the request says two things at one position, or names a piece to
+     follow and carries a picture:
      [*A request that says two things*](request-says-two-things.md).
 2. **An override already recorded** for this concern stands until a person
    changes it. It is about this concern exactly, so it sits above a page named

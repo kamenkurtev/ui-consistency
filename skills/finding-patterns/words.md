@@ -50,6 +50,9 @@ the theme are defined in `ui-consistency:values`, *Elements* and *The theme*.
 - **Particular to the reference** — what the reference has and no other member
   has, judged by what it does in this project. It goes on the checklist's *not
   copied* line.
+- **Left out** — a role the design has, or the reference and the family have,
+  that the page will not have. It goes on the checklist's *left out* line, with
+  who decided it.
 - **Convention** — what the family writes at a position, by a majority with its
   spread (`ui-consistency:conventions`, *When a count is not a convention at
   all*).

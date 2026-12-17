@@ -18,7 +18,9 @@ The size is decided from the request alone, before any project file is opened
 (`finding-patterns`, step 0). A new page, a feature, or a refactor of which
 pieces pages are built from runs all four phases. A fix or a small change to
 pages that exist runs `adjusting` in place of `finding-patterns` and `planning`,
-and still ends in a check by an agent that did not write it. Checking code
+and still ends in a check by an agent that did not write it; so does a change
+inside a shared piece the request names, with the piece in place of a page.
+Checking code
 already written is `verifying`, after `finding-patterns` where no checklist
 exists yet. `design` reads a page's design, or agrees a new page's shape with
 the person; `values`, `conventions` and `decisions` are invoked by the phases
@@ -64,7 +66,13 @@ rules that style it searched for one that rewrites it, in every state the page
 renders; the checklist then names each tool tried and what came of it. Where
 the project disagrees
 with itself, the order below decides, and each decision carries the level that
-settled it and its numbers. The checklist goes to a scratch file outside the
+settled it and its numbers. A line that rests on a reference names its file
+and the place in it; an older screen the work ports is read in its code, never
+in a document about it. Each state the reference branches on gets a line: what
+the user sees, how a check reaches it, and where it is kept. A role the design
+has, or the reference and the family have, that the page will not have goes on
+a *left out* line, with who decided it, never on *not copied*. A line a person
+changes is rewritten in place. The checklist goes to a scratch file outside the
 working copy, or into the plan or document of a process already running.
 
 ## The order of decisions
@@ -153,7 +161,10 @@ reported, the work stops and the check is said to be blind for it. A page withou
 a design, a reference page or a tree agreed in `design`, goes back to
 `finding-patterns` before the plan is shown. A person's decision at the yes that
 goes against what the order produced is recorded as an override, in their own
-words. The phase ends in one of three ways, said in one line. A fix or a small
+words. Every *left out* line is shown with the plan, as what the user will not
+see, and reported again when the plan closes. A page added to the work later
+gets its checklist before any of its code. The phase ends in one of three ways,
+said in one line. A fix or a small
 change has no plan and does not stop.
 
 ## implementing and verifying
@@ -175,17 +186,28 @@ one agent, not the agent that wrote the page and not the one shown the
 planted copy; any change to a checked page after its check, whoever makes it,
 goes back to it. Where the harness starts an agent only
 when the person asks and nobody did, or no separate agent can be started, the
-author runs the check and says plainly that it checked its own work. It reads the checklist and the page
+author runs the check and says plainly that it checked its own work. The person
+hears one line when a check starts and one when it reports. The checker is
+given the request in the person's words and their decisions, and checks that
+each line rests on the reference the request names, read where the line cites
+it. It reads the checklist and the page
 first, and the project only where they do not answer. It notes every difference
 first, the uncertain ones included, then judges each by the order the page was
 built from, and reports only what differs, with what the reference and the rest
 of the project do instead. A difference the request asked for is not a
-deviation. Where the pages can be opened in a browser, it also compares what
+deviation, and one a person's decision settled is reported apart, naming the
+decision. A state the check could not reach is named with what reaching it
+needs. Where the pages can be opened in a browser, it also compares what
 renders: the computed values, and a screenshot of the same region of each, side
 by side. A checklist that says no page could be opened, while the checker has a
-tool that opens one, is reported as a correction of the checklist. Every report
-names what the check could not see and the cost: no differences never means the
-page is right. What a second round still reports is
+tool that opens one, is reported as a correction of the checklist: the old
+line, the new line and what showed it. Where nothing was rendered, what only
+rendering shows is a list a person can close, each item with its state,
+position, expected value and how to read it. Every report
+names what the check could not see, what the next check will read again, and
+the cost: no differences never means the page is right. The agent shown the
+planted copy reads nothing outside it and recounts no line; a line it doubts
+goes to the checker of the pages. What a second round still reports is
 listed in the checker's words, not fixed a third time. The final report names the
 proof: what was planted, and whether it was caught.
 
@@ -216,6 +238,7 @@ change. It is run by an agent that did not write the change; where the harness
 starts an agent only when the person asks and nobody did, the author invokes
 `verifying`, checks the change as it says and says so. A new component in a page's own
 files that the request did not name with its place is asked about first; one that would live
-outside the pages it names sends the work to `finding-patterns`. The checklist
-names the pages still writing a position the old way, and the change leaves them
-as they are.
+outside the pages it names sends the work to `finding-patterns`. The checklist's
+lines take the forms the whole phase's do. It names the pages still writing a
+position the old way, and the change leaves them as they are. A change that
+goes into a story is attached the way a plan's story is.

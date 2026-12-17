@@ -28,5 +28,6 @@ did not name with its place, or code extracted into one.
 If the person says a page came out wrong or fixes one by hand, offer once to
 draft a report for
 https://github.com/kamenkurtev/ui-consistency/issues/new?template=a_page_came_out_wrong.yml:
-what was asked, what settled each decision, what came out wrong, every project
-name renamed to a neutral one. The person posts it, never you.
+what was asked, which skills were loaded, what settled each decision, what came
+out wrong, every project name renamed to a neutral one. The person posts it,
+never you.

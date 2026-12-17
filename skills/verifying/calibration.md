@@ -12,12 +12,14 @@ value, its own error message instead of the shared helper.
 - **The one that plants is not the one that looks.** The agent that starts the
   checker — or the author — makes the copy.
 - Tell that agent only that the copy differs from the checklist somewhere —
-  never what or where — and not to open the original the copy was made from. An
-  agent that plants and checks in one context proves only that it can find what
-  it just wrote.
-- **Plant at a position a line of the checklist carries, and tell the agent
-  shown the copy to recount no line**: the plant is found against the line as
-  written, and every file it opens counts in the work's cost.
+  never what or where. An agent that plants and checks in one context proves
+  only that it can find what it just wrote.
+- **Tell it to read nothing outside the copy** — no file, no search, no listing
+  of the original — and to recount no line.
+- Tell it to name a line it doubts, with why. The checker of the pages is given
+  that line and recounts it.
+- **Plant at a position a line of the checklist carries**: the plant is found
+  against the line as written.
 - **Where the copy lives decides what it proves.** In a git repository, copy
   the tracked files, with their uncommitted edits, into a newly created
   directory outside the checkout, with no repository in it, and remove it
@@ -73,8 +75,9 @@ as unproven.
 ## A process that already reviews each task
 
 - Where the running process sends each task to a reviewer that did not write it,
-  put the checklist and `ui-consistency:verifying` into that reviewer's brief,
-  and start no second checker for the tasks. One checker of the kind still
+  put the checklist, `ui-consistency:verifying`, the request in the person's
+  words, their decisions and what earlier checks named for the next one into
+  that reviewer's brief, and start no second checker for the tasks. One checker of the kind still
   compares all its pages at the end.
 - Calibrate with the same brief. Plant a type role with only part of its bundle
   set — the weight changed, the typeface left as it was: the kind of difference
