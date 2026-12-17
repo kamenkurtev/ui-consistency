@@ -8,6 +8,8 @@ in this repository.
 
 ## Unreleased
 
+## v1.11.0 (2026-12-17)
+
 - A checklist is checked against what the request names: a line that rests on
   a reference names its file and place, the checker is given the request and
   the person's decisions, and a wrong line comes back as the old line, the new
