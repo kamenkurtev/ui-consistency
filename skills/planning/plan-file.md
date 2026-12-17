@@ -83,22 +83,25 @@ with the result, since nothing else keeps it.
       `<path to the reference>`, against the checklist below.
       <the checklist's lines, one per position — checklist.md>
       Must not be copied from the reference: <what is particular to it>.
-      Not in this task: <a line of the checklist left out on purpose, and why> — or
-      nothing.
+      Not in this task: <a line of the checklist this task does not carry, on
+      purpose, and why> — or nothing.
       1. Re-read the checklist before writing — do not work from memory.
       2. Report the page ready for its check. Whoever dispatched this task
          sends it to the checker of its kind — the one agent with
          `ui-consistency:verifying` kept for every page of this kind, started at
          the first, not the one that wrote it or the one shown the planted
          copy — or, where the running process has each task reviewed, to that
-         reviewer, with this checklist and `ui-consistency:verifying` in its
-         brief; and sends back what it reports. Fix that.
+         reviewer, with this checklist, `ui-consistency:verifying`, the request
+         in the person's words, their decisions, and what earlier checks named
+         for the next one in its brief; and sends back what it reports. Fix
+         that.
       3. Report the status here — or, handed on without this plan, to whoever
          handed it over: `done` once the check has passed, or `parked — <why>`.
 - [ ] **<page>** — `parked — <why>`
 - [ ] **Close the plan** — once every task above is done or parked, and none
-      is waiting on a person: report what is under `## Decided` with the
-      result, and delete the plan where it was a file.
+      is waiting on a person: report what is under `## Decided` and every
+      *left out* line with the result, and delete the plan where it was a
+      file.
 ````
 
 ## Every task stands alone
@@ -114,7 +117,7 @@ does not travel with it.
 - For a person, the tasks' first lines are the summary: the page and its status.
 - **A task's prose never narrows its own checklist.** *"Change nothing else"*
   does not take a line off it.
-- If a line is left out of this task on purpose — another task owns it, a person
+- If this task does not carry a line on purpose — another task owns it, a person
   said so — name it under *Not in this task*, with why, and check the page
   against the checklist without that line.
 - A line the prose contradicts without naming it is a line the task still
@@ -130,7 +133,8 @@ Every task done or parked, none waiting on a person, and the last check passed:
 **the plan is closed.**
 
 - **The tasks and their checklists go.**
-- **What a person decided is reported** with the result.
+- **What a person decided is reported** with the result, and every *left out*
+  line, as what the user will not see.
 - An override outlives the work only where a process keeps decisions
   (`ui-consistency:decisions`, *An override*); this plugin keeps none of its
   own.

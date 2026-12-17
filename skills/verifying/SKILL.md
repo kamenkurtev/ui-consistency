@@ -32,6 +32,8 @@ work and kind of page: [*Proving the check can see*](calibration.md).
   agent: a subagent where the harness has them, otherwise a new session given
   only what is below.
 - **Start the checker, and the agent shown the planted copy.**
+- **Tell the person in one line when a check starts** — which page, which
+  checker — **and in one line when it reports**, with what it found.
 - If the harness starts an agent only when the person asks, their yes to a plan
   that names the agents is that ask.
 - A fresh turn in the same session is the same agent with the same context, and
@@ -62,7 +64,12 @@ Give the checker:
 - the checklist for the page — its shape is
   `../finding-patterns/checklist.md`;
 - the page, or the list of pages that changed;
-- how the project is run and the pages opened, where the author knows it.
+- the request, in the person's own words, and every decision a person made
+  against the order — under `## Decided`, or where the running process keeps
+  them;
+- how the project is run and the pages opened, where the author knows it;
+- what the earlier checkers of this work named for the next check, and any line
+  the agent shown the planted copy doubted.
 
 Then:
 
@@ -76,8 +83,12 @@ Then:
 **The checklist and the page first, then the project where they do not answer.**
 A checklist is eight to twelve lines on purpose, and the regions below are more
 than any checklist carries. Read the repository the way `finding-patterns` does,
-for three things only:
+for four things only:
 
+- **The reference each line rests on**: check that it is the one the request
+  names (`ui-consistency:decisions`, *The order*), and read it at the
+  place the line cites. A line that rests on another, or that the reference
+  contradicts there, is a correction of the checklist.
 - **A region the checklist does not carry**: re-derive it from the code — its
   own search, run on the reference first, in the bound the checklist names
   (`ui-consistency:conventions`, *Prove the search can see before trusting a
@@ -90,9 +101,12 @@ for three things only:
   each value, the stylesheets the page loads and the classes it uses, the shared
   pieces it reuses.
 
+**Write each correction of the checklist as the old line, the new line, and
+what showed it** — the file and place, or the count with its search.
+
 Read no further than that: the checklist and the page stay the thing checked.
-Read no process's own state — its plan, its ledger, its progress files — beyond
-the reports of this kind's earlier checker.
+Read no process's own state — its plan, its ledger, its progress files: what you
+need of it is in the brief.
 
 ## Compare region by region
 
@@ -103,6 +117,14 @@ open.
 **Compare each region in every state its own code branches on** — who is
 signed in, a flag, a mode, empty, loading — or name the states you did not
 compare. A pass covers only the states compared.
+
+- Reach each state the way its checklist line says.
+- If a state cannot be reached here, name it with what reaching it needs — a
+  setting, data, an outside event, a permission only a person has.
+- If reaching a state would change data that other people use, reach it only
+  where the brief allows that; otherwise name it as not reached, with what
+  reaching it needs.
+- If a check changed such data, say what changed and where.
 
 **Where the pages can be opened in a browser, compare what renders as well as
 what the code writes.** Find out for yourself whether they can, as
@@ -143,7 +165,7 @@ Beyond the items, compare the same regions:
   one a flag or a wrapper replaces, or one a rule of the theme or of the shared
   piece outranks in any state the page renders (`ui-consistency:values`,
   *Every subject: the same rules*) — and a limit inside a shared piece that the
-  checklist leaves out: name the value the page shows, and the file that gives it;
+  checklist does not carry: name the value the page shows, and the file that gives it;
 - the reused pieces: the shared component, helper or class used, not rewritten;
 - **a state the piece in use already has** — busy, disabled, an icon's place —
   written by hand beside it, whether the project or a library gives the piece:
@@ -197,7 +219,13 @@ Beyond the items, compare the same regions:
 - nothing the checklist marks *not copied* was copied from the reference — a
   shared piece the reference itself bypasses included, the one most easily
   copied in good faith (`ui-consistency:decisions`, *A named reference does not
-  carry its own drift*).
+  carry its own drift*);
+- every role the design has, or the reference and the family have, is on the
+  page.
+- If a *left out* line drops a role and names who decided that, report the role
+  under *Settled by a person*.
+- If a *left out* line names nobody, report it as a correction of the
+  checklist.
 
 **Note every difference first**, the uncertain ones included. Then judge each as
 *Reading a difference* says, and report what it keeps: where, and what the
@@ -207,6 +235,10 @@ that match.
 **True, but not this task's** — a difference the reference already has, or one
 a checklist line settled: report it apart, under that heading, never as a
 difference of the page.
+
+**Settled by a person** — a difference a decision you were given settles, such
+as a size off the scale the person chose, or a role they left out: report it
+apart, under that heading, naming the decision, never as a difference to fix.
 
 Name a file that is not of the kind — a dispatcher, a route table, a barrel, a
 wrapper that imports the pages — **as not of the kind**. Never measure it as a
@@ -254,10 +286,15 @@ page that deviates.
 - **Name a region you could not evaluate; never pass it** — a rule you cannot
   judge from the code, a technology you could not read with confidence, a child
   you could not open, a theme you could not resolve.
-- **Unless the page was rendered, name what only rendering shows as
-  unevaluated**: the size a region turns out at, overflow, which minimum or
-  maximum wins, what scrolls, overlapping hit areas, gestures. The values the
-  code writes are still checked.
+- **Unless the page was rendered, list what only rendering shows** — the size
+  a region turns out at, overflow, which minimum or maximum wins, what scrolls,
+  overlapping hit areas, gestures, a state that lasts a moment — **as items a
+  person can close**, each with the state, the position, the value expected,
+  and how to read it: a computed value through the platform's remote debugging,
+  a pixel sample of a screenshot, a burst of screenshots.
+- The values the code writes are still checked.
+- An item stays unevaluated until it is closed. The final report of the work
+  lists each item, closed — by whom and how — or still open.
 - If the pages could not be opened, name each tool tried, by name, and what
   came of it, or that your tools have none that opens a page.
 - Then name the values checked from the code only — type, spacing, colour — and
@@ -269,6 +306,9 @@ page that deviates.
   shared pieces' own rules for what it uses, and look up every class it uses.
 - A class with no rule in the project is not unstyled: its rule may live where
   you cannot read it, so its colours and spacing are unevaluated.
+- **Name what you read that the next check of this work will read again** — a
+  shared piece's or a library's own rules for a piece, a gap every page has —
+  each with what it showed and its file.
 - End with the cost: **how many pages were compared, how many project files were
   opened and how many searches were run — every checker's included, as one
   total.** Say that a number you did not keep is an estimate.

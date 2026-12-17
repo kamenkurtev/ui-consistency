@@ -217,8 +217,8 @@ and says which:
 3. **Another process is running.** The tasks go into its plan; no second
    document.
 
-When the work is done, what you decided against the order is reported with the
-result; the plan itself goes.
+When the work is done, what you decided against the order, and every role the
+page leaves out, is reported with the result; the plan itself goes.
 
 ## Three things you can say to it
 

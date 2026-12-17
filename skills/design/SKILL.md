@@ -32,8 +32,10 @@ there is none — in words, drawn only when asked.
 - **Look before deciding there is none**: what came with the request, what the
   task or ticket carries, what the request points at.
 - **An older screen the work ports or restores** — in the project's history or
-  beside it — is the page's design: read it for its roles, their order, what it
-  shows in each state, and where it splits the page.
+  beside it — is the page's design: read its code for its roles, their order,
+  what it shows in each state, and where it splits the page.
+- Read the older screen itself, never a document about it: a document says what
+  somebody saw, and the code says what the user sees.
 - Say which it was, or say there was no design — otherwise an agent that never
   looked and an agent that found nothing report the same thing.
 - A `DESIGN.md` at the project root is not this page's design: its values are

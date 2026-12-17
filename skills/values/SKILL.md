@@ -51,6 +51,12 @@ what is particular to each.
   it.
 - Follow a value into the piece where its source is in the project. Where it is
   not, name what renders as unevaluated.
+- **A piece that draws inside its own encapsulated tree takes a value only
+  through what it exposes** — the properties it reads, the parts it names. Read
+  those in the installed version, or read the piece rendered; a value written
+  on it any other way is not what renders.
+- **A weight the loaded typeface lacks is not what renders**: the nearest weight
+  it loads is. Check which weights it loads before recording one.
 - **Before recording a value from the classes the family writes, read what it
   renders, where its pages can be opened in a browser**: open one member, in the
   state that shows each position — a dialog open, a tab chosen — and read the
@@ -64,6 +70,10 @@ what is particular to each.
   came of trying it — or that your tools have none.
 - Say that no page can be opened only once every such tool was tried and none
   opened it.
+- **If the page runs only inside an app on a device or an emulator**, open it
+  there — through the platform's remote debugging of its view, or by
+  screenshots — and name the engine, its version and the build you read:
+  another engine renders the same code differently.
 - If the project builds to static files and the tool that opens pages refuses a
   local file, serve the build on the loopback address only, open it there, and
   stop the server afterwards.

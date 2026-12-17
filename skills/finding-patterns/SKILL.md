@@ -29,6 +29,7 @@ Decide the branch **from the request alone, before any project file is opened**.
 |---|---|---|---|
 | a new page, a set of pages, a refactor of which pieces pages are built from | the whole phase, steps 1–8 | the family, in its bound | the checklist; the pages, through a plan |
 | a fix or a small change to pages that exist — the positions a request names, on the pages it names | `ui-consistency:adjusting` | those pages, and those positions across the family — its budget | those pages only — with the files only they use |
+| a change inside a shared piece the request names | `ui-consistency:adjusting`, the piece in place of a page | the piece, and that position on the pages that use it — its budget | the piece only — with the files only it uses |
 | checking code already written | `ui-consistency:verifying`, after this phase where no checklist exists | the checklist and the page | a report |
 
 - **Say it in one line** before anything else: *sized as a small change — a
@@ -96,6 +97,7 @@ Decide the branch **from the request alone, before any project file is opened**.
   the page has and what each shows**; the family answers what fills them and
   how each is written, and the design's values are matched to the theme
   (`../design/reading.md`).
+- If the work ports an older screen, read its code, never a document about it.
 
 Read in this order:
 

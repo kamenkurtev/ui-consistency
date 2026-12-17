@@ -71,8 +71,8 @@ what is not a member **before** counting:
   a barrel, a wrapper.
 - **A candidate that renders no holder and no region of the kind is not of the
   kind.** Report it so; never count it as a member that lacks them.
-- **State both numbers** — candidates considered, members counted — and what was
-  left out and why.
+- **State both numbers** — candidates considered, members counted — and which
+  were removed and why.
 - **If the members span more than one area** — app, library or package — **or
   are more than can be read in full**, it is a large project: follow
   [*A large project: split, sample, group*](large-project.md) before counting.
@@ -125,6 +125,18 @@ must find what the reference writes.
   says.
 - **Search for the exact name.** A container whose name starts with the
   component's once turned 18 uses into 25.
+- **Find a property written across lines**: search with a pattern that spans
+  lines, or for the name alone and read each hit in place.
+- **Check a claim about a character that does not show** — a non-breaking
+  space, a tab, a direction mark — on the file's bytes, never on what a search
+  or a reader displays.
+- **Count a position whose colour, label or icon is chosen by a value** — a
+  status, a type, a code — over the screens that render the same values: find
+  them by searching for the values themselves, inside the family's bound or
+  outside it. They settle which value shows which way.
+- Before recording that the data lacks what such a choice is made by, check
+  whether it follows from what the data carries — a general status from its
+  codes — and read a screen that already works it out.
 - **If the task adds a position no member has** — a second control, a control
   nobody has here — or changes a role the page already has, count it as
   [*A position no member has*](position-no-member-has.md) says.
