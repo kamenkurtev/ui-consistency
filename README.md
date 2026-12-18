@@ -3,11 +3,11 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kamenkurtev/ui-consistency/main/docs/images/demo-dark.gif">
-    <img src="https://raw.githubusercontent.com/kamenkurtev/ui-consistency/main/docs/images/demo-light.gif" width="960" alt="A request to add vehicles like the couriers, the agent's own notes from the run, then the existing Couriers page and the Vehicles page the agent wrote">
+    <img src="https://raw.githubusercontent.com/kamenkurtev/ui-consistency/main/docs/images/demo-light.gif" width="720" alt="A request to add vehicles like the couriers, the agent's own notes from the run, then the existing Couriers page and the Vehicles page the agent wrote">
   </picture>
 </p>
 
-ui-consistency is a plugin for Claude Code, Codex, Cursor, Copilot CLI and
+**ui-consistency** is a plugin for Claude Code, Codex, Cursor, Copilot CLI and
 Gemini CLI. Before your coding agent writes a new page, it reads how your
 existing pages are built, so the new one can be written the same way.
 
@@ -279,7 +279,7 @@ and behaves like the rest of your project. The reasoning behind the design is in
 
 ## Feedback
 
-ui-consistency is under active development and is built entirely with Claude
+**ui-consistency** is under active development and is built entirely with Claude
 Code. If a page comes out wrong, please
 [open a report](https://github.com/kamenkurtev/ui-consistency/issues/new?template=a_page_came_out_wrong.yml).
 Your agent can draft it for you, with your project's names replaced. If the
