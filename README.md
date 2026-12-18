@@ -3,7 +3,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kamenkurtev/ui-consistency/main/docs/images/demo-dark.gif">
-    <img src="https://raw.githubusercontent.com/kamenkurtev/ui-consistency/main/docs/images/demo-light.gif" width="960" alt="A request to add vehicles like the couriers, the agent's own notes from the run, then the existing Couriers page and the Vehicles page the agent wrote">
+    <img src="https://raw.githubusercontent.com/kamenkurtev/ui-consistency/main/docs/images/demo-light.gif" width="720" alt="A request to add vehicles like the couriers, the agent's own notes from the run, then the existing Couriers page and the Vehicles page the agent wrote">
   </picture>
 </p>
 
