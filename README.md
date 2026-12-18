@@ -7,7 +7,7 @@
   </picture>
 </p>
 
-ui-consistency is a plugin for Claude Code, Codex, Cursor, Copilot CLI and
+**ui-consistency** is a plugin for Claude Code, Codex, Cursor, Copilot CLI and
 Gemini CLI. Before your coding agent writes a new page, it reads how your
 existing pages are built, so the new one can be written the same way.
 
@@ -279,7 +279,7 @@ and behaves like the rest of your project. The reasoning behind the design is in
 
 ## Feedback
 
-ui-consistency is under active development and is built entirely with Claude
+**ui-consistency** is under active development and is built entirely with Claude
 Code. If a page comes out wrong, please
 [open a report](https://github.com/kamenkurtev/ui-consistency/issues/new?template=a_page_came_out_wrong.yml).
 Your agent can draft it for you, with your project's names replaced. If the
