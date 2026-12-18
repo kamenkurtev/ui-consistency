@@ -1,7 +1,7 @@
 {
   "name": "ui-consistency",
   "version": "1.11.0",
-  "description": "Keeps new UI consistent with a project's existing pages. Your coding agent reads how they are built and writes new ones the same way.",
+  "description": "Keeps new UI consistent with a project's existing pages. Before your coding agent writes a new page, it reads how the others are built and writes the new one the same way.",
   "author": {
     "name": "Kamen Kurtev"
   },
@@ -29,14 +29,14 @@
   "skills": "./skills/",
   "interface": {
     "displayName": "ui-consistency",
-    "shortDescription": "Pages built like your others",
-    "longDescription": "ui-consistency makes your project's own design system something the coding agent reads before it writes UI. Ask for a page, a form or a change to one, and the agent first reads how the pages you already have are built: which shared components they use and how, the theme and its tokens, how they validate input and show errors. Then it writes the new page the same way, from a checklist, and has a separate agent compare the result with the page it follows. It works with any UI technology, including plain HTML and CSS, in a single app or a monorepo, and needs no configuration. It reads only your project; it has no server, no network access and no telemetry, and writes nothing into your repository besides the pages you asked for. It needs a project with code to read: in a conversation without one there is nothing for it to follow.",
+    "shortDescription": "New pages that match your app",
+    "longDescription": "Coding agents write UI code that works but often doesn't match the rest of the app: a different button variant than every other page, a hardcoded colour where the theme has one, a form validated by hand instead of with the helper the other forms use. ui-consistency adds the step they skip. Before your coding agent writes a new page, it reads how your existing pages are built: the components they import, the theme, how forms are validated and errors shown. It writes a checklist for the new page, shows you the plan before any code, builds the page from it, and then a second agent compares the result with the page it followed. It works with any UI stack, including plain HTML and CSS, and there's nothing to configure. It reads only your project and saves nothing in it besides the pages you asked for: no server, no network access, no telemetry.",
     "developerName": "Kamen Kurtev",
     "category": "Developer Tools",
     "capabilities": [
       "Reads how your existing pages are built",
-      "Plans a new page from your own components and theme",
-      "Checks a written page against the page it follows"
+      "Shows you a plan before writing any code",
+      "Has a second agent check each new page"
     ],
     "websiteURL": "https://github.com/kamenkurtev/ui-consistency",
     "supportURL": "https://github.com/kamenkurtev/ui-consistency/issues",

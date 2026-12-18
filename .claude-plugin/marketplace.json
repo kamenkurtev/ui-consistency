@@ -9,7 +9,7 @@
     {
       "name": "ui-consistency",
       "source": "./",
-      "description": "Keeps new UI consistent with a project's existing pages. Your coding agent reads how they are built and writes new ones the same way.",
+      "description": "Keeps new UI consistent with a project's existing pages. Before your coding agent writes a new page, it reads how the others are built and writes the new one the same way.",
       "version": "1.11.0",
       "author": {
         "name": "Kamen Kurtev"
