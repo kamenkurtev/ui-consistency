@@ -54,8 +54,9 @@ then reads just that part and how the other pages write it, makes the change,
 and checks it.
 
 When your pages disagree with each other, the agent decides on its own, in a
-fixed order: what you asked for comes first, then the page you named, then a
-shared component over a page's own copy, then what most pages do. It tells you
+fixed order: what you asked for comes first, then a decision you overruled
+earlier, then the page you named, then a shared component over a page's own
+copy, then what most pages do. It tells you
 what it chose and why, with numbers such as "3 of 4 pages use the shared error
 helper". [docs/how-it-works.md](docs/how-it-works.md) has a diagram of each step.
 
@@ -253,7 +254,8 @@ helper, the agent uses the helper and tells you why.
 > *Submit buttons are full-width from now on, even though most pages still make
 > them auto width. We're halfway through changing it.*
 
-This outranks anything the agent counted. If your process records decisions
+Only a request for the task in hand outranks it: it comes above the page you
+named and anything the agent counted. If your process records decisions
 somewhere, such as a spec, a plan or a design document, the agent writes it
 there and it holds until someone changes it. If not, the agent reports it with
 the result, and you'll need to say it again next time.
@@ -265,7 +267,7 @@ the result, and you'll need to say it again next time.
 Before writing any code, the agent draws one static page with your project's
 spacing, type and colours, labels each region with the component that will fill
 it, and opens it in your browser. Ask for two or three layouts and it draws them
-side by side. It draws only when you ask, and the values still come from your
+on the same page. It draws only when you ask, and the values still come from your
 theme, not from the drawing.
 
 ## What it doesn't do
@@ -298,8 +300,9 @@ In Claude Code, run `/plugin marketplace update kkurtev-plugins`.
 
 MIT, see [LICENSE](LICENSE). Provided as is, without warranty of any kind.
 
-The pages at the top are from refine's
+The animation at the top runs on refine's
 [finefoods example](https://github.com/refinedev/refine/tree/main/examples/finefoods-antd),
-also MIT, with its logo cropped out.
+also MIT: Couriers is the example's own page, and the agent wrote Vehicles in
+it. The example's logo is cropped out.
 
 The plugin collects, stores and sends no data. See [PRIVACY.md](PRIVACY.md).
