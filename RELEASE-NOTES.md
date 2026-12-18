@@ -8,6 +8,10 @@ in this repository.
 
 ## Unreleased
 
+- The listings describe the plugin in plain words: the one-line description in
+  every manifest, and ChatGPT's short description, About text and capabilities,
+  in the README's voice (#507).
+
 ## v1.11.0 (2026-12-17)
 
 - A checklist is checked against what the request names: a line that rests on
