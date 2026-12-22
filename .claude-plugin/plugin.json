@@ -1,7 +1,7 @@
 {
   "name": "ui-consistency",
   "displayName": "ui-consistency",
-  "version": "1.11.0",
+  "version": "1.11.1",
   "description": "Keeps new UI consistent with a project's existing pages. Before your coding agent writes a new page, it reads how the others are built and writes the new one the same way.",
   "author": {
     "name": "Kamen Kurtev"

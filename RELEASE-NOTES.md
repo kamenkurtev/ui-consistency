@@ -7,6 +7,12 @@ new version is released, not on every merge, and each version below is tagged
 
 ## Unreleased
 
+## v1.11.1 (2026-12-22)
+
+Two corrections to how the plugin describes itself. The agent works as before.
+This version isn't on the `release` branch, so an install from `release`, such
+as Codex's with `--ref release`, stays on 1.11.0 for now.
+
 ### Listings
 
 - **The plugin's description reads the way the README does.** The one-line
