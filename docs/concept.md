@@ -1,215 +1,224 @@
 # The concept
 
-*What this is, why it is shaped this way, and what it refuses to do.*
+Why the plugin exists, why it's built the way it is, and what it doesn't do.
+How each step runs is in [how-it-works.md](how-it-works.md).
 
 ## What it is
 
-**An AI-aware design system, read from the implementation.** Every app that has
-shipped a few pages has a design system, whether or not anyone drew it: the
-components the pages import, the theme and its tokens, the spacing the pages
-share, the way forms validate and failures are shown. The team knows it by
-working in it. A coding agent does not, and nothing in the repository tells it.
-This plugin makes that system readable to the agent at the moment it writes,
-from the code itself, with nothing exported or maintained for the purpose.
+Every app with a few pages already has a design system, whether or not anyone
+wrote it down. It's in the components the pages import, the theme, the spacing
+the pages share, and the way forms validate and show errors. The team knows it
+from working in the code. A coding agent doesn't, and nothing in the repository
+tells it.
 
-The way of working is **Design-Driven Development**. What the end user sees
-drives the code, the way tests drive it in test-driven development: the page is
-read before it is written, and comes out consistent with the rest the first time
-instead of being corrected in review.
+The plugin has the agent read that system from the code at the moment it writes
+a page. Nothing has to be exported or kept up to date for it.
 
-The design is read wherever it actually lives. Where a page has a design of its
-own, a picture or a described screen, its structure is followed and its values
-are matched to the theme; one the theme lacks is proposed as a new entry. A
-`DESIGN.md` that describes the design system in words is read with the theme.
-Where there is no design, the pages already built are the design. That is the
-usual case. Tools that make a design system AI-ready usually do it by exporting
-it for the agent; this one reads it where it already is.
+We call this way of working **Design-Driven Development**. What the end user
+will see drives the code, the way tests drive it in test-driven development.
+The page is read before it's written, so it comes out like the rest the first
+time and doesn't need fixing in review.
+
+The agent reads the design wherever it is:
+
+- **A design for the page**, such as a picture or a described screen. Its
+  layout is followed and its values are matched to the theme. A value the
+  theme doesn't have is proposed as a new entry.
+- **A `DESIGN.md`** that describes the design system in words, read together
+  with the theme.
+- **The pages already built.** This is the usual case.
 
 ## The problem
 
-An agent writing UI knows frameworks and component libraries in general. It does
-not know **this project**, so it writes pages that work and look wrong:
+An agent knows frameworks and component libraries in general, but it doesn't
+know this project. So it writes pages that work and still look wrong:
 
-- the right button, with the wrong variant, size, colour or styles, because it
-  never looked at how that button is written in that place on the other pages;
-- its own form validation, where the project validates with a library on almost
-  every page;
-- a new way of catching and showing an error, on every page it writes;
-- a literal colour or margin, where the project has a theme;
-- a snippet pasted again, where it should have become a component.
+- the right button with the wrong variant, size or colour, because it never
+  checked how the other pages use that button in that place;
+- its own form validation, where the project uses a library on almost every
+  page;
+- a new way of catching and showing errors, on every page it writes;
+- a hardcoded colour or margin where the project has a theme;
+- the same snippet pasted again where it should have become a component.
 
-Every one of those renders and passes review. Every one is a small, permanent
-divergence: the next page is copied from this one.
-
-**This is not a code quality problem.** Linters and type checkers pass on all of
-it. It is a *consistency with this project* problem, and the answer lives only in
-the repository and in the team's head.
+All of these render and pass review, and linters and type checkers have nothing
+to say about them. Each one is small, but it stays, and the next page gets
+copied from this one. The right answer is only in the repository and in the
+team's heads.
 
 ## What was tried first
 
-Tell the agent. A thirty-page refactor with a plan naming exactly which
-components to use — and the pages still came out different. A plan is text, and
-nothing checked page fifteen against it.
+Telling the agent. A thirty-page refactor came with a plan naming exactly which
+components to use, and the pages still came out different. Nothing checked page
+fifteen against the plan.
 
-Then programs: parsers, checks, inventories. They became thousands of lines that
-kept being wrong on the next project, and debugging them replaced the work they
-were meant to support.
+Then programs: parsers, checks, inventories. They grew to thousands of lines,
+kept being wrong on the next project, and debugging them took the time they
+were meant to save.
 
-## The shape
+## How it's built
 
-**Skills the developer's own agent follows, and nothing else.** The agent already
-reads code. The skills say how to look — in what order, what to count, how to
-decide — and the agent looks with its own tools. That is what makes
-Design-Driven Development possible here without a drawing: the design is
-recovered from what exists.
+The plugin is a set of skills that the developer's own agent follows, and
+nothing else. The agent can already read code. The skills tell it where to
+look, what to count and how to decide, and it does the looking with its own
+tools.
 
-The work goes through four phases, the same whether a planning process such as
-superpowers is running or not:
+The work goes through four phases, whether or not a planning process such as
+superpowers is running:
 
-1. **Find the pattern** — read a reference page top to bottom and left to right,
-   search what the other pages reuse and how, take values from the theme, and
-   turn the page's structure into a checklist for the task.
-2. **Plan** — one task per page, each carrying what makes it checkable.
-3. **Implement** — one page at a time, in a fresh context, from the checklist.
-4. **Verify** — a separate agent compares each page with the reference, region by
-   region, and then the whole set; where none can be started, the author does,
-   and says so.
+1. **Find the pattern.** Read a reference page from top to bottom and left to
+   right, check what the other pages reuse and how, take values from the theme,
+   and write the page's structure as a checklist.
+2. **Plan.** One task per page, each with what it takes to check it.
+3. **Implement.** One page at a time, in a fresh context, from its checklist.
+4. **Verify.** A separate agent compares each page with the reference, part by
+   part, and then all the pages together. If a second agent can't be started,
+   or the person hasn't allowed one, the author checks its own work and says
+   so.
 
-A fix or a small change to pages that exist takes a shorter phase of its own,
-which reads only the positions it touches across the pages. Three more skills
-are called from the phases when a step needs them: the project's values —
-theme, spacing, type, elements — how to count what its pages do, and the order
-that settles a choice.
-Two are asked for on their own or reached from a phase: a page's design, agreed
-in words before it is built, and an accessibility standard, measured only when
-somebody asks for it or the project states one.
+A fix or a small change to existing pages has a shorter phase of its own. It
+reads only the parts it touches, on that page and across the others.
 
-The design has a skill of its own. Where one comes with the work it is read for
-the page's structure, and its values are matched to the theme, never written
-into a page as they stand. Where there is none and no page is near enough to
-follow, the shape is agreed with the person in words, as a tree of the
-project's own pieces — and drawn, with the project's values, only when somebody
-asks to see it.
+The phases call on five more skills, and the last two can also be asked for on
+their own:
 
-With another process running, each phase adds to that process's spec and plan
-rather than starting a second one. It tells by what exists on disk, not by which
-plugins are installed.
+- `values`: the theme, spacing, type and elements;
+- `conventions`: how to count what the pages do;
+- `decisions`: the order that settles a choice;
+- `design`: a page's design, or its shape agreed in words when there's nothing
+  to follow. It draws the page only when asked;
+- `accessibility`: a standard, checked only when someone asks or the project
+  requires one.
 
-## The ideas everything else follows from
+If another process is running the work and keeps a spec or a plan, each phase
+adds to it instead of starting its own. A plan left over from an earlier run
+counts as neither the request nor an override: the agent works its counts and
+decisions out again from the code.
 
-### Roles are universal; names are local
+## The ideas behind it
 
-A page has a holder, a header, a content area, fields, a submit button, a way of
-showing a failure. Every technology has those roles, and every technology fills
-them with different pieces — a framework component, a custom element, a partial,
-a block of markup with a shared class. So the skills name roles and read what
-fills them from the project. A project of plain HTML and CSS goes through the
-same phases.
+### Skills name roles, the project fills them
 
-### A named reference outranks a count, and you can overrule either
+Every page has the same roles: something that holds the page, a header, a
+content area, fields, a submit button, a way to show an error. Every technology
+fills them with different things, such as a framework component, a custom
+element, a partial, or a block of markup with a shared class. So the skills talk
+about roles and read from the project what fills each one. A project in plain
+HTML and CSS goes through the same phases.
 
-Eight pages sharing a convention and eight pages sharing a mistake look
-identical to a counter. So a person names the page to follow, and counting only
-separates what repeats from what belongs to that page alone. Counts are honest
-only with two more facts:
+### A page someone names counts for more than a count
 
-- **where the component stands** — in one app, 10 of 18 buttons were full-width,
-  which reads as no rule; by position it was 10 of 10 in the content area and 0
-  of 4 in toolbars;
-- **how many files** — four identical buttons in one file are one page's habit.
+A counter can't tell eight pages sharing a convention from eight pages sharing
+a mistake. So a person names the page to follow, and counting only separates
+what repeats from what belongs to that one page. A count also needs two more
+facts before it means anything:
 
-**What naming a page settles, and what it does not.** It settles what the page
-*is*: which roles it has, in what order, how it behaves. It does not settle
-whether to reach for the project's own shared piece. A page named as the
-reference because it is the right shape may have been written before that piece
-existed, and copying what it hand-writes would produce the drift this exists to
-prevent, with a blessing nobody gave. So the shared piece wins over the copy
-inside the reference, and both sides are said in one line.
+- **Where the component sits.** In one app, 10 of 18 buttons were full-width,
+  which looks like no rule at all. By position it was 10 of 10 in the content
+  area and 0 of 4 in toolbars.
+- **How many files.** Four identical buttons in one file are one page's habit.
 
-**An override** is a person's decision against what everything above produced —
-*submit buttons are full-width from now on, even though most pages still write
-them auto* — the case counting can never reach, because the project is half way
-through changing and the majority is the old way. It sits directly under the
-request and above a named page, because it is about one concern while a
-reference is a pointer at a whole page, and where it is kept it stands until
-somebody changes it.
+Naming a page settles what the page is: its parts, their order, how it behaves.
+It doesn't settle whether to use a shared component. The named page may be
+older than that component, and copying its own version would bring back the
+drift the plugin is there to stop. So the shared component wins, and the agent
+says so in one line.
 
-An override is the one thing a task cannot work out again for itself, so it is
-the one thing kept — in whatever document the running process already uses for
-decisions, never in a file of this plugin's own. With no such process it is
-reported with the result, and nothing keeps it. Nothing writes one nobody gave.
+### The agent decides, and says why
 
-### It decides, and says what settled it
+When the reference and the rest of the project agree, the agent goes with them.
+When they don't, a fixed order settles it:
 
-Where the reference and the rest of the project agree, the agent takes the answer
-and says so. Where they disagree, a written order settles it — the request, an
-override somebody gave before, a named page, the shared piece over a private
-copy, the newest members, the majority with its file spread, the reference — and
-the decision is reported with the level that settled it and the numbers under it.
+1. what the request asked for;
+2. an earlier override (see below);
+3. a page someone named;
+4. a shared component over a page's own copy;
+5. the newest pages, when there's no majority;
+6. the majority, and how many files it spans;
+7. the reference the agent chose.
 
-A question is a thing somebody has to settle by hand, which is the work this
-exists to remove, and a tool that interrogates gets switched off. Four things
-wait on a person: the plan, shown for a yes before any code; a request that says
-two things at one position, or leaves open what the page must show, reported as
-blocking, where only the positions it touches wait on the answer; a tie in the
-order whose answer changes code outside the task; and a new component the
-request did not name with its place, or code extracted into one, asked on its
-own with what it touches, since it adds a piece the project did not have. A
-proposal — a theme entry, a single place for shared values — and a contradiction
-the project carries are reported, with the plan where there is one.
+Each decision is reported with the level that settled it and the numbers.
 
-### A plan carries its check
+Every question is something a person has to settle by hand, and a tool that
+keeps asking gets switched off. So only four things wait for an answer:
 
-What failed before was a plan with nothing closing the loop. Here every page task
-carries its checklist, what not to copy, and a check by an agent that did not
-write the page. Before any of those checks is made, whoever hands out the
-tasks proves the check can see, once per work and kind of page, on a copy of the
-reference with one difference planted.
+- the plan, before any code;
+- a request that says two things about one part, or doesn't say what the page
+  should show. It's reported as blocking, and only the parts it touches wait;
+- a tie in the order whose answer changes code outside the task;
+- a component the request didn't name with its place, or code moved into a new
+  one. It's asked on its own, with what it touches.
 
-### Silence is never success
+Smaller proposals, such as a new theme value, and contradictions the project
+already has are reported with the plan.
 
-"It found nothing" can mean the pages match, or that nothing was looked at. Every
-phase says what it read, whether it sampled, and what it could not interpret.
+### Overrides
+
+Sometimes most pages are wrong on purpose: the project is halfway through a
+change and the majority is still the old way. *Submit buttons are full-width
+from now on, even though most pages still make them auto width.* No count can
+get there, so a person says it, and that's an override. It ranks just below the
+request and above a named page, because it's about one thing while a named page
+points at a whole page.
+
+An override is the only thing a task can't work out again on its own, so it's
+the only thing kept. It goes wherever the running process already records
+decisions, never into a file of the plugin's own. If there's no such place, it's
+reported with the result and has to be said again next time. The agent never
+records an override nobody gave.
+
+### Every plan carries its check
+
+What failed before was a plan that nothing checked. Here every page task carries
+its checklist, what not to copy from the reference, and a check by an agent that
+didn't write the page. Before the pages are checked, the check itself is tried
+on a copy of the reference with one difference planted, once for each piece of
+work and kind of page, to show that it catches it.
+
+### Every phase says what it didn't read
+
+"Found nothing" can mean the pages match, or that nothing was looked at. So
+every phase says what it read, whether it sampled, and what it couldn't make
+sense of.
 
 ### Nothing is kept that can be worked out again
 
-A count is true of the code as it was read, and the code moves on. Written to a
-file it becomes a thing to review, keep in step between branches and find stale —
-and a count nobody notices has gone stale is worse than none. Everything the
-order settles is reproducible from the same code, so a task keeps nothing.
-
-One thing is not reproducible: a person overruling the order. That goes wherever
-the running process already records what was decided — never into a document of
-this plugin's own; with no such process, it is reported with the result.
+A count is true of the code when it was read, and the code moves on. Saved to a
+file, it becomes something to review, keep in step across branches and find out
+of date, and a stale count nobody notices is worse than none. Everything the
+order settles can be worked out again from the same code, so a task keeps
+nothing once it's done. Overrides are the one exception.
 
 ## What it writes down
 
-- **A checklist**, inside the task: the page's structure as questions, in reading
-  order, each line carrying the project's own piece, how it is written and what
-  settled it. Where no plan already holds it, it is written to a scratch file
-  outside the working copy, so a compacted conversation does not lose it. It
-  goes when the task does.
-- **A plan** — only when no other process wrote one, only while the work runs,
-  and **never in the project's repository**. Planning ends in one of three ways:
-  the work stays with us, and the plan goes into the checklists' scratch file
-  outside the working copy, deleted with the work; the work becomes a story, and
-  the plan is attached to it, complete enough for a developer without the
-  conversation or the checkout; or another process is running, and the tasks go
-  into its plan. When the work is done, what a person
-  decided and every role the page leaves out are reported, and the plan goes.
-- **A drawing of the page-to-be**, only when somebody asks to see it: one
-  self-contained document outside the working copy, drawn with the project's
-  values and labelled with its own components. Nothing is ever read back out of
-  it.
+- **A checklist** for each page task: the page's structure in reading order,
+  each line with the project's own component, how it's written and what settled
+  it. If no plan holds it, it goes in a scratch file outside the working copy,
+  so it survives when the conversation is compacted. It goes when the task
+  does.
+- **A plan**, only when no other process has written one, only while the work
+  runs, and never in the project's repository. It ends in one of three ways:
+  - the agent does the work: the plan stays in the scratch file with the
+    checklists and is deleted when the work is done;
+  - the work becomes a story for someone else: the plan is attached to it,
+    complete enough for a developer who wasn't in the conversation and doesn't
+    have the checkout;
+  - another process is running: the tasks go into its plan.
+
+  When the work is done, the agent reports any override and every part the new
+  page leaves out.
+- **A drawing of the page**, only when someone asks to see it: one
+  self-contained file outside the working copy, drawn with the project's values
+  and labelled with its own components. Nothing is ever read back from it.
 
 ## What this is not
 
-- **Not the whole job.** Whatever process is running keeps the plan, the tests
-  and the logic. This has one subject: what the end user sees, coming out like
-  the rest of the project so nobody fixes it by hand afterwards.
-- **Not a test suite.** It writes none, and never starts one.
-- **Not a linter.** It has no opinion about your code in general.
-- **Not a design-system opinion.** It follows *your* vocabulary.
-- **Not a gate.** Nothing fails a build.
-- **Not a program.** No parser, no network, no telemetry, no account, no key.
-- **Not for sale.** Free and open source.
+- **The whole job.** Whatever process is running keeps the plan, the tests and
+  the logic. This plugin makes what the end user sees come out like the rest of
+  the project, so nobody has to fix it by hand afterwards.
+- **A test suite.** It writes no tests and never runs any.
+- **A linter.** It has no opinion on your code in general.
+- **A design-system opinion.** It follows your project's own vocabulary.
+- **A gate.** It never fails a build.
+- **A program.** No parser, no network, no telemetry, no account, no key.
+- **For sale.** It's free and open source.

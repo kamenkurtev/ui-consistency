@@ -1,16 +1,17 @@
 # ui-consistency Release Notes
 
-What changed for somebody who already has the plugin installed, newest first.
-An installed copy updates when `.claude-plugin/plugin.json` names a new version;
-each version below is one of those, and is tagged `v<version>`. What is merged
-waits under *Unreleased* until the next release. Numbers in brackets are issues
-in this repository.
+What changed in each version, newest first. Your installed copy updates when a
+new version is released, not on every merge, and each version below is tagged
+`v<version>` on GitHub. Changes that are merged but not released yet wait under
+*Unreleased*. Numbers in brackets are issues in this repository.
 
 ## Unreleased
 
-- The listings describe the plugin in plain words: the one-line description in
-  every manifest, and ChatGPT's short description, About text and capabilities,
-  in the README's voice (#507).
+### Listings
+
+- **The plugin's description reads the way the README does.** The one-line
+  description in every tool's manifest, and the short description, About text
+  and capabilities in ChatGPT's listing, are now plain sentences. (#507)
 
 ## v1.11.0 (2026-12-17)
 

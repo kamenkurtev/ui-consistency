@@ -45,8 +45,8 @@ pages, the agent works in four steps:
 4. **Check.** A second agent compares each new page with the reference, part by
    part, and opens it in a browser if it can. Before it checks your pages, the
    check is tried on a copy with one deliberate mistake, to make sure it catches
-   it. If your setup can't start a second agent, the first one does the check
-   and tells you so.
+   it. If your setup can't start a second agent, or you haven't allowed one, the
+   first one does the check and tells you so.
 
 Every new page goes through all four steps. The plan is skipped only for a small
 edit to a page you already have, such as a label, a field or a button. The agent
@@ -177,7 +177,8 @@ The agent picks them up on its own, so you don't need to name them.
 - **planning**: one task per page, each with its checklist
 - **implementing**: one page at a time, from its checklist
 - **verifying**: a second agent compares each page with the reference. If none
-  can be started, the agent that wrote the page checks it and tells you so
+  can be started, or you haven't allowed one, the agent that wrote the page
+  checks it and tells you so
 - **design**: follows a design for the page, or agrees its structure with you in
   words, and draws it only when you ask
 - **values**, **conventions**, **decisions**: used by the others when a step
