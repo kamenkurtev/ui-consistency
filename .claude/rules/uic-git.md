@@ -83,7 +83,8 @@
     submitting it. Fix a policy hold or a block on a file `release` carries,
     then run the gate and validate again: the directory holds every version
     that has one.
-  - Only a release moves `release`, so no other pull request is validated.
+  - Only a release, or the pull request that sets `MOVE_RELEASE` back to `yes`
+    (below), moves `release`, so no other pull request is validated.
   - After it merges, go through every issue it closed: the release comment,
     the label off, and `Done` (`.claude/skills/uic-triaging/SKILL.md`,
     *When a release is cut*).
@@ -96,6 +97,12 @@
   `release` branch at the files an install uses from that tag. An installed
   copy updates when `plugin.json` names a new version, so users receive
   releases, not every merge.
+  - `release` moves only while `MOVE_RELEASE` in the workflow is `yes`. With
+    `no`, the version is still tagged and published as a GitHub Release, and
+    every install from `release` — the directory's, Codex's — stays on the last
+    version `release` carries. The release section says so.
+  - The pull request that sets it back to `yes` moves `release` to the current
+    version when it merges.
 - **OpenAI's plugin directory takes a ZIP, not the repository.**
   - Every version uploaded is a new package version, which OpenAI reviews
     again before it is published.
@@ -104,8 +111,8 @@
     only the Codex manifest, the skills, the icon and the licence:
     `git archive --format=zip -o ui-consistency-<version>.zip v<version> -- .codex-plugin skills .claude-plugin/icon.svg LICENSE README.md`
 - **Nobody commits to `release`.** Development stays trunk-based on `main`;
-  `release` only ever carries the last release, and Anthropic's directory
-  follows it.
+  `release` only ever carries a release — the last one, unless `MOVE_RELEASE`
+  holds it back — and Anthropic's directory follows it.
   - It holds what an install uses — the `SHIPPED` list in
     `scripts/version-check.sh`, the readme and the licence — and nothing else:
     from an organisation it has not verified, the directory accepts only

@@ -25,8 +25,8 @@ input of the next or judges its output.
      this step again.
    - Name any other miss in the pull request; it waits for real work.
    - The owner runs it for a contribution from outside.
-10. **The directory's validation**, in a release pull request only
-    (`uic-git.md`, *Versions*).
+10. **The directory's validation**, only in a release pull request, or one that
+    sets `MOVE_RELEASE` back to `yes` (`uic-git.md`, *Versions*).
 11. **Open the PR and merge it** — how is in `uic-git.md`.
 
 ## How the reviews are done
