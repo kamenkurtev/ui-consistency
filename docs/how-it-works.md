@@ -1,7 +1,9 @@
 # How it works
 
-What the skills do, drawn. The skills are the source; each diagram names the
-skill it draws.
+Each diagram draws one skill, or one part of it. The skills are what the agent
+actually follows, so if this page and a skill ever disagree, the skill is right.
+Words the skills use in their own sense, like *reference*, *family* or
+*position*, are defined in [words.md](../skills/finding-patterns/words.md).
 
 ## The path of a request
 
@@ -14,19 +16,18 @@ flowchart LR
   S -->|"checking code already written"| VE
 ```
 
-The size is decided from the request alone, before any project file is opened
-(`finding-patterns`, step 0). A new page, a feature, or a refactor of which
-pieces pages are built from runs all four phases. A fix or a small change to
-pages that exist runs `adjusting` in place of `finding-patterns` and `planning`,
-and still ends in a check by an agent that did not write it; so does a change
-inside a shared piece the request names, with the piece in place of a page.
-Checking code
-already written is `verifying`, after `finding-patterns` where no checklist
-exists yet. `design` reads a page's design, or agrees a new page's shape with
-the person; `values`, `conventions` and `decisions` are invoked by the phases
-when a step needs them; `accessibility` measures against a standard only when
-asked or when the project states a requirement. Where another process already
-keeps a spec or a plan, the phases add to it instead of writing a second one.
+- The agent sizes the work from the request alone, before it opens any file.
+- A new page, a feature, or a refactor of which components pages are built
+  from goes through all four phases.
+- A fix or a small change to existing pages goes through `adjusting` instead,
+  and so does a change inside a shared component the request names. It still
+  ends with a check.
+- Checking code that's already written is `verifying`, after
+  `finding-patterns` if there's no checklist yet.
+- The phases call `values`, `conventions` and `decisions` when they need them.
+  `design` and `accessibility` can also be asked for on their own.
+- If another process already keeps a plan for the work, the phases add to it.
+- More in `finding-patterns`, step 0.
 
 ## finding-patterns
 
@@ -50,30 +51,23 @@ flowchart LR
   A --> B --> C --> PL["planning"]
 ```
 
-Nothing but the checklist is written while this phase runs. Before step 1 the
-steps and the three phases after become a task list, one task each, each naming
-the skill or file its step opens — and step 6's, the page opened, or the
-browser tools tried and the rules that style it searched — and none is marked done until those are invoked, opened
-or searched. A tool listed by name only that opens a page or drives a browser
-is loaded with the task list's tools. The reference is the page the request names, level 3 of the order,
-or, when nobody named one, the page the phase chooses and says it chose, level 7. It is read holder by holder,
-down into its children, including how a form is validated and how a failure is
-shown. The family is counted within its bound, and every search is first run on
-the reference to prove it can see. What the other pages import is used, never
-rewritten, and values come through the theme. A value is read where it renders,
-on one member opened in a browser, or, where no page can be opened, from the
-rules that style it searched for one that rewrites it, in every state the page
-renders; the checklist then names each tool tried and what came of it. Where
-the project disagrees
-with itself, the order below decides, and each decision carries the level that
-settled it and its numbers. A line that rests on a reference names its file
-and the place in it; an older screen the work ports is read in its code, never
-in a document about it. Each state the reference branches on gets a line: what
-the user sees, how a check reaches it, and where it is kept. A role the design
-has, or the reference and the family have, that the page will not have goes on
-a *left out* line, with who decided it, never on *not copied*. A line a person
-changes is rewritten in place. The checklist goes to a scratch file outside the
-working copy, or into the plan or document of a process already running.
+- Before step 1, the steps and the three phases after them go on a task list.
+  None is ticked off until the skill or file it names has been opened.
+- The reference is the page the request names. If nobody named one, the agent
+  picks the closest page and says which.
+- It reads the reference part by part, including how forms are validated and
+  how errors are shown.
+- Each search runs on the reference first, to prove it finds what's there, and
+  then on the other pages of the same kind.
+- Shared components are reused and values come from the theme. A value is read
+  where it renders, in a browser when a page can be opened.
+- Where the pages disagree, the order below decides, and each checklist line
+  says what settled it.
+- Anything the new page won't have goes on a *left out* line, with who decided
+  it.
+- The checklist is the only thing written. It goes in a scratch file outside
+  the working copy, or into the plan of a process that's already running.
+- More in `finding-patterns`, steps 1 to 8.
 
 ## The order of decisions
 
@@ -94,16 +88,16 @@ flowchart LR
   P --> K --> Z
 ```
 
-The first level that applies settles a position, and the decision is reported
-with that level and its numbers (`decisions`, *The order*). The first three come
-from a person: the request, an override a person gave, a page somebody named,
-which settles what the page is and never whether to use a shared piece. Level 4
-is searched as wide as the page can import from, so two of three pages
-bypassing a shared piece do not outvote it, the named page's own copy included.
-The newest members decide where a count has no majority, or where the project's
-written rule agrees with them; more files outrank more occurrences. A piece
-beside another that fills the same role on the same page is written the way that
-one is, after levels 1 to 3 and before any count.
+- The first level that applies decides. The agent says which one it was, with
+  the numbers.
+- A named page decides what the page is: its parts, their order, how it
+  behaves. It doesn't decide whether to use a shared component, so a shared
+  component wins over the named page's own copy.
+- The newest pages decide only where there's no majority. In a count, more
+  files beat more occurrences.
+- A component next to another that does the same job on the page is written the
+  same way. That comes right after levels 1 to 3, before any count.
+- More in `decisions`, *The order*.
 
 ## What waits on a person
 
@@ -117,23 +111,20 @@ flowchart LR
   Q -->|"anything else"| O["Decided by the order, and reported"]
 ```
 
-Four things wait on a person: the plan's yes, a request that says two things, a
-question about new components and extractions, and a tie whose answer reaches
-outside the task (`decisions`, *When to ask anyway*). A request that says two
-things at one position, or leaves open what the page must show, is reported
-first, as blocking, and only the positions it touches wait on the answer. The
-question about components is asked
-once, one line each: what is created, where it will live, which pages it
-touches, and what a no means, which is the page written the way the project
-writes it now. Where nobody can answer it, the page is written that way and the
-question is reported. A proposal, such as a theme entry a value needs, is shown
-with the plan and answered by its yes. A person who says to build without
-waiting for the plan has given its yes in advance, which settles that task
-only. A person who answers the questions only by leaving them to the agent has
-answered them, not the plan, which is still shown and waits for its yes. The plan names every agent
-the work will start, each page's, the one shown the planted copy and the
-checker of each kind, so the yes asks for them where the harness starts an
-agent only when the person asks.
+- Only the four cases in the diagram wait for an answer. The agent decides
+  everything else and reports it.
+- A request that says two things blocks only the parts it touches.
+- A new component is asked about once: what gets created, where, which pages it
+  touches, and what happens on a no.
+- A smaller proposal, like a new theme value, is shown with the plan and
+  accepted with its yes.
+- If the person said to go ahead without waiting, the plan is still shown, but
+  nobody waits for it. What it proposes holds for this task only.
+- "You decide" answers the questions, not the plan. The plan still waits for
+  its yes.
+- The plan lists every agent the work will start, so where a tool needs
+  permission to start them, the yes gives it.
+- More in `decisions`, *When to ask anyway*.
 
 ## planning
 
@@ -151,21 +142,17 @@ flowchart LR
   Y --> E3["Another process runs it: its loop executes the tasks"]
 ```
 
-Every page task names `implementing` and carries its checklist in the task
-itself, the reference's path, what is particular to the reference and must not
-be copied, and the shared pieces and theme values the page must use. The first
-task proves the check:
-`verifying` is run on a scratch copy of the reference with one role written
-differently, by an agent that will not check the pages; if the difference is not
-reported, the work stops and the check is said to be blind for it. A page without a shape, from
-a design, a reference page or a tree agreed in `design`, goes back to
-`finding-patterns` before the plan is shown. A person's decision at the yes that
-goes against what the order produced is recorded as an override, in their own
-words. Every *left out* line is shown with the plan, as what the user will not
-see, and reported again when the plan closes. A page added to the work later
-gets its checklist before any of its code. The phase ends in one of three ways,
-said in one line. A fix or a small
-change has no plan and does not stop.
+- The first task proves the check works. An agent that won't check the pages
+  checks a copy of the reference with one part changed. If it misses the
+  change, the work stops.
+- Each page task carries its checklist, the path of the reference, what not to
+  copy from it, and the shared components and theme values to use.
+- If the person decides something at the yes that goes against the order, it's
+  recorded as an override, in their own words.
+- Every *left out* line is shown with the plan, and again when the work is done.
+- A page added later gets its checklist before any of its code.
+- A fix or a small change has no plan and doesn't stop.
+- More in `planning`.
 
 ## implementing and verifying
 
@@ -181,35 +168,19 @@ flowchart LR
   M -->|"last page of the kind"| S["Compare all the pages of the kind together"]
 ```
 
-The checker is one agent per kind of page, or per group of a kind too large for
-one agent, not the agent that wrote the page and not the one shown the
-planted copy; any change to a checked page after its check, whoever makes it,
-goes back to it. Where the harness starts an agent only
-when the person asks and nobody did, or no separate agent can be started, the
-author runs the check and says plainly that it checked its own work. The person
-hears one line when a check starts and one when it reports. The checker is
-given the request in the person's words and their decisions, and checks that
-each line rests on the reference the request names, read where the line cites
-it. It reads the checklist and the page
-first, and the project only where they do not answer. It notes every difference
-first, the uncertain ones included, then judges each by the order the page was
-built from, and reports only what differs, with what the reference and the rest
-of the project do instead. A difference the request asked for is not a
-deviation, and one a person's decision settled is reported apart, naming the
-decision. A state the check could not reach is named with what reaching it
-needs. Where the pages can be opened in a browser, it also compares what
-renders: the computed values, and a screenshot of the same region of each, side
-by side. A checklist that says no page could be opened, while the checker has a
-tool that opens one, is reported as a correction of the checklist: the old
-line, the new line and what showed it. Where nothing was rendered, what only
-rendering shows is a list a person can close, each item with its state,
-position, expected value and how to read it. Every report
-names what the check could not see, what the next check will read again, and
-the cost: no differences never means the page is right. The agent shown the
-planted copy reads nothing outside it and recounts no line; a line it doubts
-goes to the checker of the pages. What a second round still reports is
-listed in the checker's words, not fixed a third time. The final report names the
-proof: what was planted, and whether it was caught.
+- There's one checker for each kind of page, never the agent that wrote it. Any
+  later change to a checked page goes back to the checker.
+- If a second agent can't be started, or the person hasn't allowed one, the
+  author checks its own work and says so.
+- The checker compares each checklist line with the reference the request
+  names. If the pages open in a browser, it also compares the computed values
+  and screenshots side by side.
+- It notes every difference first, then judges each by the same order. What the
+  request asked for isn't a difference.
+- Every report says what the check couldn't see and what it cost. No
+  differences doesn't mean the page is right.
+- Whatever is still open after the second round is listed for the person.
+- More in `implementing` and `verifying`.
 
 ## adjusting
 
@@ -225,20 +196,13 @@ flowchart LR
   IM --> VE["verifying, by an agent that did not write it, or by the author, who says so"]
 ```
 
-Before step 1 a small change makes a task list of three, its checklist,
-`implementing` and `verifying`, and none is marked done until what it names is
-done: the checklist written, or the skill invoked and carried out. It reads
-about ten project files and ten searches before `implementing`, and about twenty-five of each for the whole change, the checks
-included; each agent is given the budget left and reports its own count, and
-past fifty it is no longer a small change. It skips every position the change
-does not touch, the plan, and
-the stop for a yes. It never skips the proof that a search can see, the order,
-or the check, whose proof is one plant at a changed position, once for the
-change. It is run by an agent that did not write the change; where the harness
-starts an agent only when the person asks and nobody did, the author invokes
-`verifying`, checks the change as it says and says so. A new component in a page's own
-files that the request did not name with its place is asked about first; one that would live
-outside the pages it names sends the work to `finding-patterns`. The checklist's
-lines take the forms the whole phase's do. It names the pages still writing a
-position the old way, and the change leaves them as they are. A change that
-goes into a story is attached the way a plan's story is.
+- The agent reads only the parts the request names, and how the other pages of
+  the same kind write them.
+- It reads about ten files and runs about ten searches before it writes, and
+  about twenty-five of each for the whole change, the check included.
+- It skips the plan and the wait for a yes. It doesn't skip the order or the
+  check.
+- A new component the request didn't name is asked about first. One that would
+  live outside the pages it names sends the work to `finding-patterns`.
+- Pages that still do this part the old way are named and left as they are.
+- More in `adjusting`.
