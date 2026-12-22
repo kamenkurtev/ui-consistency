@@ -1,12 +1,12 @@
 name: release
 
 # A version merged to main is a release: this tags it v<version> and publishes
-# its section of RELEASE-NOTES.md as a GitHub Release, once. On every merge it
-# points the `release` branch at the files an install uses, taken from that tag,
-# so nobody does any of it by hand. Anthropic's directory follows `release`, and
-# so sees releases, not every merge; from an organisation it has not verified it
-# accepts only Markdown, text, JSON, YAML and images, so the repository's own
-# tooling stays out of `release`.
+# its section of RELEASE-NOTES.md as a GitHub Release, once. On every merge,
+# while MOVE_RELEASE below is 'yes', it points the `release` branch at the files
+# an install uses, taken from that tag, so nobody does any of it by hand.
+# Anthropic's directory follows `release`, and so sees releases, not every merge;
+# from an organisation it has not verified it accepts only Markdown, text, JSON,
+# YAML and images, so the repository's own tooling stays out of `release`.
 on:
   push:
     branches: [main]
@@ -14,6 +14,13 @@ on:
 # One run at a time: each moves `release` on from where the last one left it.
 concurrency:
   group: release
+
+# `release` moves only while this is 'yes'. With 'no', a version is still tagged
+# and published as a GitHub Release, and every install from `release`, the
+# directory's among them, stays on the last version it carries. The merge that
+# sets it back to 'yes' moves `release` to the current version.
+env:
+  MOVE_RELEASE: 'no'
 
 permissions:
   contents: write
@@ -45,6 +52,7 @@ jobs:
           gh release create "v$version" --target "$GITHUB_SHA" --title "v$version" --notes-file notes.md
 
       - name: Point release at the files an install uses, from the tag
+        if: env.MOVE_RELEASE == 'yes'
         env:
           GIT_AUTHOR_NAME: 'github-actions[bot]'
           GIT_AUTHOR_EMAIL: '41898282+github-actions[bot]@users.noreply.github.com'
