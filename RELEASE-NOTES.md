@@ -13,6 +13,13 @@ new version is released, not on every merge, and each version below is tagged
   description in every tool's manifest, and the short description, About text
   and capabilities in ChatGPT's listing, are now plain sentences. (#507)
 
+### Gemini CLI
+
+- **The agent checks its own pages also when you haven't allowed a second
+  agent.** `USING.md` said it does that only when no second agent can be
+  started. The `verifying` skill also covers a tool that starts agents only
+  when asked, and a person who said to start none. (#511)
+
 ## v1.11.0 (2026-12-17)
 
 - A checklist is checked against what the request names: a line that rests on
