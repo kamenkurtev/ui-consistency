@@ -56,6 +56,13 @@
 - **A PR that changes what ships adds its line under `## Unreleased`** in
   `RELEASE-NOTES.md`, saying what somebody who installed the plugin will
   notice, and leaves the version alone.
+  - Put the line under a `###` heading for the skill or part it changes: the
+    skill's name, *Session hook*, a harness's name, *Listings*. Add the heading
+    if it is not there yet.
+  - Start the line with one sentence in bold: what somebody who installed the
+    plugin now sees. Then, in at most three plain sentences, what happened
+    before and why it changed. End with the issue number.
+  - Explain any term of the plugin's own the line uses, or leave the term out.
   - The gate fails on a branch touching `hooks/`, `skills/`, `USING.md`,
     `GEMINI.md` or a manifest with nothing under *Unreleased*. `USING.md` and
     `GEMINI.md` are what Gemini CLI loads; `hooks/` is what an install from
@@ -64,6 +71,9 @@
   - `scripts/bump.sh` (`minor` / `major` as above) moves the version in every
     file that carries it, and turns *Unreleased* into the new version's section.
     Do not edit the version by hand.
+  - Open the new section with a sentence or two on what matters most in it,
+    for somebody who uses the plugin. Leave released sections as they are:
+    each is already a GitHub Release.
   - The gate fails on a moved version with no section, or with lines left under
     *Unreleased*.
   - Its body has one `Closes #<n>` for each issue labelled `awaiting-release`
