@@ -7,6 +7,13 @@ new version is released, not on every merge, and each version below is tagged
 
 ## Unreleased
 
+## v1.12.0 (2026-12-23)
+
+The agent follows the project the same way, with less loaded for the job: one set
+of browser tools, no extra agent for a single page, and a checklist as long as
+the page needs. This version isn't on the `release` branch, so an install from
+`release`, such as Codex's with `--ref release`, stays on 1.11.0 for now.
+
 ### finding-patterns
 
 - **The agent loads one set of browser tools, not all you have.** It loaded
