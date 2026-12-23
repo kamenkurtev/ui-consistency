@@ -93,7 +93,7 @@ reference — and the theme entries it uses.
   stop, except for a question that waits on a person
   (`ui-consistency:decisions`, *When to ask anyway*).
 
-## 5. What is never skipped
+## 5. What is kept
 
 - **The proof that the search can see**: whatever you do count, run the search
   on the reference first — `ui-consistency:conventions`, *Prove the search can
@@ -103,9 +103,11 @@ reference — and the theme entries it uses.
   *The order*).
 - If it is a question that waits on a person, ask it
   (`ui-consistency:decisions`, *When to ask anyway*).
-- **The check, by an agent that did not write the change and was not shown the
-  planted copy** — `ui-consistency:verifying`. This is the part a small change
-  is most tempted to drop.
+- **The check** — `ui-consistency:verifying`, by an agent that did not write the
+  change and was not shown the planted copy. This is the part a small change is
+  most tempted to drop.
+  - If no such agent can or may be started, check the change yourself, as *Then*,
+    below, says.
 - Its proof is one plant, at a position the change touches, in a copy of that
   one file — **once for the change, not once per round of checking**. A second
   round reuses the first proof; a second plant proves nothing the first did not
@@ -150,6 +152,8 @@ reference — and the theme entries it uses.
   in the scratch location the harness gives, or in the system's temporary
   directory; say its path in one line, and delete it once the change has passed
   its check.
+- **Write the file's full path into the task list too**, on each task still
+  open: a path only said in the conversation can be lost to compaction.
 - If the process already running keeps a document, put the checklist there
   instead.
 - If no write outside the working copy is allowed, keep the checklist in the

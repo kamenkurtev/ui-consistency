@@ -1,6 +1,6 @@
 ---
 name: finding-patterns
-description: For what the end user sees — finds how this project already builds that kind of page (the components its pages reuse, theme values, validation, error handling) and writes it as a checklist before any UI code. Use when anything the end user sees is built or changed — a page, screen, form or component — whether or not the request names a page to follow, and before a plan's first task that changes what the user sees is handed to anyone, whichever process wrote the plan.
+description: For what the end user sees — finds how this project already builds that kind of page (the components its pages reuse, theme values, validation, error handling) and writes it as a checklist before any UI code. Use when a page, screen, form or component is built, or pages are refactored — whether or not the request names a page to follow, and before a plan's first task that changes what the user sees is handed to anyone, whichever process wrote the plan. A fix or a small change to pages that exist is ui-consistency:adjusting.
 ---
 
 # Finding the pattern
@@ -41,12 +41,16 @@ Decide the branch **from the request alone, before any project file is opened**.
   - one per step 1–8, each naming what it opens — `words.md` at 2,
     `ui-consistency:values` at 2, 3 and 6, `ui-consistency:conventions` at 3
     and 4, `ui-consistency:decisions` at 7, `checklist.md` at 8, and at 6 a
-    member opened, else the browser tools tried, the rules that style it
+    member opened, else the browser toolsets tried, the rules that style it
     searched;
   - then one each for `ui-consistency:planning`, `ui-consistency:implementing`
     and `ui-consistency:verifying`.
-- **Load now, with the task list's tools, every tool listed by name only whose
-  name says it opens a page or drives a browser**: step 6 tries them.
+- **If your browser tools are listed by name only, load one toolset now**, with
+  the task list's tools: step 6 tries it. A toolset is what one server or
+  extension gives; load its tools that open a page, act on it, read its computed
+  values and take a screenshot.
+  - If your instructions prefer a toolset for the project's pages, load that one.
+  - Load another only when the first does not open the page.
 - If the harness has no task list, write the list at the head of step 8's
   scratch file, created now.
 - Mark a task done only once everything it names was opened, searched or
@@ -164,8 +168,7 @@ In this order; the rules are in `ui-consistency:conventions`:
   files.
 - **Count only the positions likely to carry a line** — a role filled by a
   shared piece, a way of writing a role the family may share, something
-  particular to the reference — and the position the task changes. The checklist
-  keeps eight to twelve of them.
+  particular to the reference — and the position the task changes.
 - **One search per position**, an alternation of the exact names over every
   member at once; narrow one that returns too much by position instead of
   paging through it. A grouped search is one search, run here, never split
@@ -245,8 +248,11 @@ In this order; the rules are in `ui-consistency:conventions`:
 - **Write it to a file outside the working copy before going on**, in a newly
   created directory in the harness's scratch location or the system's temporary
   directory, and say its path in one line: compaction keeps only a summary of
-  the rest. Every page's checklist of the work goes into that one file; delete
-  it with the work.
+  the rest.
+- **Write the file's full path into the task list too**, on each task still
+  open: a path only said in the conversation can be lost to compaction.
+- Every page's checklist of the work goes into that one file; delete it with the
+  work.
 - If a plan already exists, put the checklist into its task instead; if the
   process already running keeps a document, put it there instead.
 - If no write outside the working copy is allowed, keep the checklist in the
@@ -255,25 +261,6 @@ In this order; the rules are in `ui-consistency:conventions`:
   position the task changes: *trail of links — the one in the header, now
   following the tree; no second one* (`ui-consistency:conventions`, *A position
   no member has*).
-
-## An example, from the request to the checklist
-
-*Add a returns page like the orders page.*
-
-- **Step 0.** *Sized as a new page: the whole phase.*
-- **Step 1.** Orders is named: it is the reference, at level 3.
-- **Step 2.** Its tree: the shared page holder; a toolbar with the title one
-  level down; a filter row; a table of rows; on a failed load, its own error box.
-- **Steps 3–4.** The kind is *list*, the project's own word: its list pages
-  live in `src/pages/lists`. Four members of five candidates; the route table
-  is removed. Each search finds orders' own use first, so it can see.
-- **Step 5.** The shared error helper is used in 28 files and by 3 of the 4
-  members. Orders' own error box is not copied: the shared piece wins at level 4.
-- **Step 6.** Orders, opened, renders what its classes write. The spacing base
-  is 4; orders' literal 18 is not copied.
-- **Step 7.** The filter row is there because orders has one, at level 3; it is
-  written through the shared filter bar the other members use, at level 4.
-- **Step 8.** Each becomes a line with what settled it.
 
 ## Say what you read, what it cost, and what you could not read
 

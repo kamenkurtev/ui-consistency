@@ -70,17 +70,18 @@ superpowers is running:
    right, check what the other pages reuse and how, take values from the theme,
    and write the page's structure as a checklist.
 2. **Plan.** One task per page, each with what it takes to check it.
-3. **Implement.** One page at a time, in a fresh context, from its checklist.
+3. **Implement.** One page at a time, from its checklist, each in a fresh
+   context when there are several.
 4. **Verify.** A separate agent compares each page with the reference, part by
    part, and then all the pages together. If a second agent can't be started,
    or the person hasn't allowed one, the author checks its own work and says
    so.
 
 A fix or a small change to existing pages has a shorter phase of its own. It
-reads only the parts it touches, on that page and across the others.
+reads only the parts it touches, on those pages and across the others.
 
-The phases call on five more skills, and the last two can also be asked for on
-their own:
+The phases call on five more skills. `values`, `design` and `accessibility` can
+also be asked for on their own:
 
 - `values`: the theme, spacing, type and elements;
 - `conventions`: how to count what the pages do;

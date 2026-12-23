@@ -40,9 +40,6 @@ handed you this skill says about them. That part is not done until you have.
    is built: `ui-consistency:verifying` on a scratch copy of the reference with
    one role deliberately written differently, kept outside the repository
    (`../verifying/calibration.md`).
-   - If the planted difference is not reported, stop and say the check is blind
-     for it.
-   - The agent shown the planted copy is not the one that then checks the pages.
 2. **Extractions the user accepted.** Build a shared component, partial or class
    before any page that uses it.
    - A theme entry the plan's yes agreed for a design's value is added here too,
@@ -54,8 +51,8 @@ handed you this skill says about them. That part is not done until you have.
 
 ## What every page task carries
 
-- the checklist for that page, in the task itself — it is short on purpose, and
-  a path is no use to somebody who does not have the checkout;
+- the checklist for that page, in the task itself: a path is no use to somebody
+  who does not have the checkout;
 - the path of the reference;
 - `ui-consistency:implementing`, named as the skill that writes the page;
 - what is **particular to the reference** and must not be copied;
@@ -74,9 +71,10 @@ handed you this skill says about them. That part is not done until you have.
   yes** before any code.
 - **Show every *left out* line of every checklist together**, beside the plan,
   as what the user will not see, with who decided each.
-- **The plan shown names every agent the work will start** — each page's, the
-  one shown the planted copy, the checker of each kind of page — so the yes to
-  it, one given in advance included, asks for them.
+- **The plan shown names every agent the work will start** — each page's, where
+  the work has more than one page, the one shown the planted copy, the checker
+  of each kind of page — so the yes to it, one given in advance included, asks
+  for them.
 - If the person said to build without waiting for the plan, that is the plan's
   yes, given in advance: show the plan and go on to *How the phase ends*
   without waiting.
@@ -119,7 +117,8 @@ a story for another developer.*
    work.
    - If they were written to none, write the plan to a new file, in a newly
      created directory in the scratch location the harness gives, or in the
-     system's temporary directory, and say its path in one line.
+     system's temporary directory, say its path in one line, and write the full
+     path into the task list.
    - If no write outside the working copy is allowed, keep the plan in the turn
      and say so in one line.
    - Then `ui-consistency:implementing`, and start the agents the plan's yes

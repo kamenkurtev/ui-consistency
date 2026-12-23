@@ -131,11 +131,10 @@ arithmetic are in [*Contrast: pairs, schemes, thresholds*](contrast.md).
   is the finding this check exists for — report it with the numbers.
 - **Where the project states none**, the standard's 2.5.8: a target of at least
   24 by 24, in the unit the platform measures in.
-- The standard exempts a target inline in a sentence, one the platform itself
-  draws, one whose size is essential to what it does, one with a big enough
-  equivalent elsewhere on the same page, and one with enough space around it
-  that the space makes up the size. Record those with their size; do not report
-  them as failing.
+- Record a target the standard exempts with its size; do not report it as
+  failing: one inline in a sentence, drawn by the platform itself, essential in
+  its size, with a big enough equivalent on the same page, or with enough space
+  around it.
 - **The size comes from the code**, not from a picture: the component, the
   theme, and the stylesheets that apply to it.
 - **Unevaluated**: a size set by a stylesheet you could not read, or one that

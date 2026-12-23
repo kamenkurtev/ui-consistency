@@ -63,20 +63,19 @@ what is particular to each.
   computed type, spacing and colour at each position you take a value for.
 - **Find out whether a page can be opened; never assume it cannot.** Look among
   your tools, the ones listed by name only and still to be loaded included, for
-  one that opens a page or drives a browser, and at how the project says it is
-  run. A session with no shell can still have one.
+  a browser toolset — what one server or extension gives to open a page or drive
+  a browser, a single tool included, or a browser the shell can run — and at how
+  the project says it is run. A session with no shell can still have one.
+- **Try one toolset at a time**, loading its tools that open a page, act on it,
+  read its computed values and take a screenshot. If it does not open the page,
+  try the next.
 - **Name that lookup wherever you say whether a page could be opened**: each
-  tool whose name says it opens a page or drives a browser, by name, and what
-  came of trying it — or that your tools have none.
-- Say that no page can be opened only once every such tool was tried and none
-  opened it.
-- **If the page runs only inside an app on a device or an emulator**, open it
-  there — through the platform's remote debugging of its view, or by
-  screenshots — and name the engine, its version and the build you read:
-  another engine renders the same code differently.
-- If the project builds to static files and the tool that opens pages refuses a
-  local file, serve the build on the loopback address only, open it there, and
-  stop the server afterwards.
+  toolset tried, by name, and what came of it — or that you have none.
+- Say that no page can be opened only once every toolset you have was tried and
+  none opened it.
+- If the page runs only inside an app on a device or an emulator, or the tool
+  that opens pages refuses a built local file:
+  [*A page the browser tools do not open directly*](opening-a-page.md).
 - Read what renders before you record the value, in the same phase; never put
   the reading off to a later phase.
 - If a rendered value differs from the one the classes write, record both, and
@@ -126,10 +125,7 @@ properties, preprocessor variables, a shared stylesheet, a config file.
   values against every theme whose applications use it.
 - **A value that names a theme entry must exist in the theme that applies** — for
   a shared layer, in every theme that renders it. The type system accepts a
-  missing one, nothing fails at runtime, and it renders as nothing: on one
-  workspace about 100 call sites wrote a colour their theme did not define,
-  beside 31 correct ones under another theme, and counted across the workspace
-  it read as a unanimous 131 of 131.
+  missing one, nothing fails at runtime, and it renders as nothing.
 - **Never write a value a theme does not define as a convention.** Adding the
   entry changes code outside the task, so it is a proposal
   (`ui-consistency:decisions`, *When to ask anyway*): report the theme it is

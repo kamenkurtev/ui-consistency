@@ -7,6 +7,33 @@ new version is released, not on every merge, and each version below is tagged
 
 ## Unreleased
 
+### finding-patterns
+
+- **The agent loads one set of browser tools, not all you have.** It loaded
+  every tool that can open a page, and some setups have dozens. It now tries one
+  set and moves to the next only if the page doesn't open. `values` does the
+  same. (#517)
+- **The checklist is as long as the page needs.** It was held to eight to twelve
+  lines, so a line that mattered could be left out to keep to the number. Every
+  part of the page with something to settle now gets a line. (#517)
+- **A small change goes straight to the skill for small changes.** The
+  description of `finding-patterns` covered those too, so an install without the
+  session hook could load it first for nothing. (#517)
+- **The checklist's path is kept in the task list.** It was only said in the
+  conversation, and could be lost when a long session was compacted. `adjusting`
+  and `planning` do the same. (#517)
+
+### implementing
+
+- **A single page is written in your session.** The agent started another agent
+  for every page, also when there was only one. It still does for several pages,
+  and a separate agent still checks the result. (#517)
+
+### All skills
+
+- **A new page loads a little less text.** Repeated passages are gone, and cases
+  most jobs never meet moved to files that are opened only when needed. (#517)
+
 ## v1.11.1 (2026-12-22)
 
 Two corrections to how the plugin describes itself. The agent works as before.

@@ -43,7 +43,8 @@ did not name with its place, or code extracted into one.
   it touches across the family, skips the rest deliberately, and says so.
 - **planning** — one task per page, each carrying its checklist, what not to
   copy, and a check by a separate agent; stops for a yes.
-- **implementing** — one page per task in a fresh context, from the checklist.
+- **implementing** — one page per task, from the checklist, each in a fresh
+  context where the work has several.
 - **verifying** — a separate agent compares each page with the reference region
   by region, with a check first proved to catch a planted difference; where none
   can be started, or the person has not allowed one, the author does, and says

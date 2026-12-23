@@ -30,7 +30,8 @@ Read before proposing anything: `docs/concept.md`, then `skills/`.
 - `skills/` — five phases, `finding-patterns`, `adjusting`, `planning`,
   `implementing`, `verifying`, and five subjects: `design` and `accessibility`,
   each asked on its own or reached from a phase, and `values`, `conventions`
-  and `decisions`, reached from the phases: a step that needs one names it as a
+  and `decisions`, reached from the phases — `values` also when somebody asks
+  what the project's theme or scale is: a step that needs one names it as a
   skill to invoke, never as a link. A file of any other skill that a step reads
   is its path written out, never a link: a catalog's linter fails a skill whose
   link leaves its folder. Each is reached by its `description`, in any language.

@@ -25,7 +25,7 @@ flowchart LR
 - Checking code that's already written is `verifying`, after
   `finding-patterns` if there's no checklist yet.
 - The phases call `values`, `conventions` and `decisions` when they need them.
-  `design` and `accessibility` can also be asked for on their own.
+  `values`, `design` and `accessibility` can also be asked for on their own.
 - If another process already keeps a plan for the work, the phases add to it.
 - More in `finding-patterns`, step 0.
 
@@ -159,7 +159,7 @@ flowchart LR
 ```mermaid
 flowchart LR
   P["Prove the check on a planted copy, once per kind"]
-  P --> W["One page per task, fresh: re-read the checklist, write region by region"]
+  P --> W["One page per task: re-read the checklist, write region by region"]
   W --> C["The checker of the kind compares region by region"]
   C -->|"differences"| F["Fix, and check again, twice at most"]
   F --> C
@@ -168,6 +168,8 @@ flowchart LR
   M -->|"last page of the kind"| S["Compare all the pages of the kind together"]
 ```
 
+- When there's more than one page, each is written by an agent of its own, if the
+  tool has them.
 - There's one checker for each kind of page, never the agent that wrote it. Any
   later change to a checked page goes back to the checker.
 - If a second agent can't be started, or the person hasn't allowed one, the

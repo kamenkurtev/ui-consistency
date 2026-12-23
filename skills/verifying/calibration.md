@@ -46,10 +46,9 @@ value, its own error message instead of the shared helper.
   same instructions — not the one shown the planted copy: that one knows a plant
   exists, and reads the page expecting one. That new agent is the one checker of
   that kind for the work.
-- **A change without a plan** owes the proof once, and cheaply: one plant, at the
-  position the change touches, in a copy of that one file.
-- **Once for the change**: the second round of checking, and any later checker of
-  the same page, reuses it.
+- **A change without a plan** owes the proof once for the change: one plant, at
+  the position the change touches, in a copy of that one file. The second round
+  of checking, and any later checker of the same page, reuses it.
 
 ## When the plant counts
 
@@ -77,8 +76,8 @@ as unproven.
 - Where the running process sends each task to a reviewer that did not write it,
   put the checklist, `ui-consistency:verifying`, the request in the person's
   words, their decisions and what earlier checks named for the next one into
-  that reviewer's brief, and start no second checker for the tasks. One checker of the kind still
-  compares all its pages at the end.
+  that reviewer's brief, and start no second checker for the tasks. One checker
+  of the kind still compares all its pages at the end.
 - Calibrate with the same brief. Plant a type role with only part of its bundle
   set — the weight changed, the typeface left as it was: the kind of difference
   a general review passes.

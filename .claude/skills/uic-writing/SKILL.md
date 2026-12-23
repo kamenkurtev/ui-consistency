@@ -44,6 +44,10 @@ Anthropic's skill authoring guide (https://platform.claude.com/docs/en/agents-an
 - Write an exception as its own line, its condition first — *If …, …* — never as a clause inside the rule it limits.
 - Write *never* only for a rule that no line of the same skill makes an exception to; state one that has an exception plainly, the exception on its own line: the current models read *never* as absolute (the Fable 5.2 page of the prompting guide).
 - Fix a line that reads two ways by rewriting it, and two lines that disagree by rewriting the pair, rather than by adding a clause beside them.
+- Give a number as a limit only where the platform or the step needs one, and say which things get a line instead: the current models keep to a count, and what they drop to meet it is lost to whoever reads the result (the Opus 5.6 page).
+- Where a step can use several tools, name which to try first and when to try the next, not *every* one: each loaded tool takes context (the authoring guide, *Avoid offering too many options*).
+- Ask for a separate agent only where the work needs one — several pages, or a check by an agent that did not write them: the current models follow a standing instruction to delegate on a small job too (the Opus 5 and Fable 5.2 pages).
+- Have a path a later step needs written where compaction keeps it, in the task list or a file, as well as said (the Sonnet 5.6 page).
 - Ask for what was done and what settled it, never for the reasoning written out: the current models may decline a request to write out their reasoning (the Fable 5.1 and Opus 5 pages of the prompting guide).
 - Have a check note every finding, the uncertain ones included, and filter in a step of its own: a check told to report only what matters finds less (the Sonnet 5 and Opus 4.8 pages).
 

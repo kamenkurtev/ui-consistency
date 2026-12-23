@@ -98,9 +98,6 @@ must find what the reference writes.
   *none of them write this* only when the same search, over the same files,
   found something else.
 
-*Why:* a loop run once over the whole list instead of once per file reported
-*0 of 9* twelve times, holder included — the opposite of the truth.
-
 ## Counting honestly
 
 - **Count per position** — a role where it stands — never per component alone:

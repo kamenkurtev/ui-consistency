@@ -49,8 +49,9 @@ tasks.
 ## Agents
 
 Started by this work; the yes to this plan asks for them: <a page's, one per
-page task, where the harness has subagents>, the one shown the planted copy, and
-the checker of <each kind of page>.
+page task, where the work has more than one page and the harness has
+subagents>, the one shown the planted copy, and the checker of <each kind of
+page>.
 
 ## Decided
 
