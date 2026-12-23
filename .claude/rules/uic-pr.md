@@ -25,8 +25,9 @@ input of the next or judges its output.
      this step again.
    - Name any other miss in the pull request; it waits for real work.
    - The owner runs it for a contribution from outside.
-10. **The directory's validation**, only in a release pull request, or one that
-    sets `MOVE_RELEASE` back to `yes` (`uic-git.md`, *Versions*).
+10. **The directory's validation**, only in a pull request that moves `release`: a
+    release while `MOVE_RELEASE` is `yes`, or the one that sets it back to `yes`
+    (`uic-git.md`, *Versions*).
 11. **Open the PR and merge it** — how is in `uic-git.md`.
 
 ## How the reviews are done
@@ -69,7 +70,7 @@ The template is `.github/pull_request_template.md`; every section is filled.
 - each of the three reviews and what it found — "found nothing" is a result;
 - the run and what it showed — the misses fixed and those named — or that
   nothing an agent loads changed;
-- in a release, the directory's validation and what it held;
+- where it moves `release`, the directory's validation and what it held;
 - which documents were read against the change, and what was found;
 - where it was exercised, with a transcript when it changes how a harness
   loads the plugin;

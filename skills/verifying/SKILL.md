@@ -47,14 +47,10 @@ work and kind of page: [*Proving the check can see*](calibration.md).
   to it after its check — a fix, or a state a reviewer adds — and all the pages
   of that kind at the end. It is started at the first page of the kind and kept
   for the rest.
-  - If one agent cannot hold every page of a kind, split them into groups, each
-    with its own checker given the same brief; the kind's proof is not run again
-    for a group. One of those checkers compares the whole set at the end, given
-    every group's reports.
   - Where the harness can continue an agent, send that checker every page and
     every check after a change.
-  - Where it cannot, a new agent gets the same brief, the pages already checked,
-    and the earlier checker's reports on them.
+  - If it cannot, or one agent cannot hold every page of a kind:
+    [*When one checker cannot be kept*](checker-not-kept.md).
   - Where the running process already has each task reviewed, that reviewer
     checks each page ([*Proving the check can see*](calibration.md)); one
     checker of the kind compares all its pages at the end.
@@ -81,9 +77,9 @@ Then:
 ## What the checker reads
 
 **The checklist and the page first, then the project where they do not answer.**
-A checklist is eight to twelve lines on purpose, and the regions below are more
-than any checklist carries. Read the repository the way `finding-patterns` does,
-for four things only:
+A checklist carries only the positions with something to settle, and the regions
+below are more than any checklist carries. Read the repository the way
+`finding-patterns` does, for four things only:
 
 - **The reference each line rests on**: check that it is the one the request
   names (`ui-consistency:decisions`, *The order*), and read it at the
@@ -130,9 +126,9 @@ compare. A pass covers only the states compared.
 what the code writes.** Find out for yourself whether they can, as
 `ui-consistency:values`, *Every subject: the same rules*, says: a brief or a
 checklist that says no page was opened does not settle it. If the checklist's
-second line says no page could be opened and does not name a tool you have that
-opens one, report that line at the top of the report, as a correction of the
-checklist, and open the pages yourself.
+second line says no page could be opened and does not name a browser toolset you
+have that opens one, report that line at the top of the report, as a correction
+of the checklist, and open the pages yourself.
 
 Open the page and the reference in the same state, and at each position of the
 checklist compare:
@@ -286,19 +282,9 @@ page that deviates.
 - **Name a region you could not evaluate; never pass it** — a rule you cannot
   judge from the code, a technology you could not read with confidence, a child
   you could not open, a theme you could not resolve.
-- **Unless the page was rendered, list what only rendering shows** — the size
-  a region turns out at, overflow, which minimum or maximum wins, what scrolls,
-  overlapping hit areas, gestures, a state that lasts a moment — **as items a
-  person can close**, each with the state, the position, the value expected,
-  and how to read it: a computed value through the platform's remote debugging,
-  a pixel sample of a screenshot, a burst of screenshots.
-- The values the code writes are still checked.
-- An item stays unevaluated until it is closed. The final report of the work
-  lists each item, closed — by whom and how — or still open.
-- If the pages could not be opened, name each tool tried, by name, and what
-  came of it, or that your tools have none that opens a page.
-- Then name the values checked from the code only — type, spacing, colour — and
-  never report *no differences* for them.
+- **If the page was not rendered**, list what only rendering shows, and never
+  report *no differences* for a value checked from the code only:
+  [*What only rendering shows*](not-rendered.md).
 - **Every report says what the check could not see**, even when it found no
   difference: *no differences* never means *the page is right*.
 - Before writing that nothing was left unevaluated, find **every stylesheet the
@@ -316,7 +302,7 @@ page that deviates.
 ## The whole set, at the end
 
 - After the last page of a kind, its checker compares **all the pages of that
-  kind together** against their checklist. A page can pass on its own and still be the one that differs from
-  the rest.
+  kind together** against their checklist. A page can pass on its own and still
+  be the one that differs from the rest.
 - Report how many pages, how many match, which differ and how, which are parked
   and why.

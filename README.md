@@ -49,7 +49,7 @@ pages, the agent works in four steps:
    first one does the check and tells you so.
 
 Every new page goes through all four steps. The plan is skipped only for a small
-edit to a page you already have, such as a label, a field or a button. The agent
+edit to pages you already have, such as a label, a field or a button. The agent
 then reads just that part and how the other pages write it, makes the change,
 and checks it.
 
@@ -172,7 +172,7 @@ tool, and `USING.md` has the words to hand each step to an agent.
 The agent picks them up on its own, so you don't need to name them.
 
 - **finding-patterns**: how pages like this one are built in your project
-- **adjusting**: a small change to a page you already have, written the way the
+- **adjusting**: a small change to pages you already have, written the way the
   other pages write it
 - **planning**: one task per page, each with its checklist
 - **implementing**: one page at a time, from its checklist

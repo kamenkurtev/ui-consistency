@@ -14,7 +14,7 @@ page is read.**
 
 - The shape
 - Every item carries how, not whether
-- Eight to twelve items
+- Which positions get a line
 - A snapshot, and the code wins
 
 ## The shape
@@ -22,7 +22,7 @@ page is read.**
 ````markdown
 <page> against <kind> (<what decided the kind>) — from <reference>, <n> members
 of <m> candidates in <the bound>, read <date>
-rendered: <the member opened, in what state; or each tool tried to open one,
+rendered: <the member opened, in what state; or each browser toolset tried,
 by name, what came of it, and the rules that style its values searched> —
 <each value that renders other than written, with the rule and the positions it reaches; or none>
 
@@ -44,10 +44,9 @@ by name, what came of it, and the rules that style its values searched> —
 - **The second line is `finding-patterns` step 6's reading of what the family
   renders** (`ui-consistency:values`, *Every subject: the same rules*). Fill it
   before any line that takes a value from classes.
-- If no page could be opened, the second line names each tool tried, by name,
-  and what came of it, or that your tools have none that opens a page; then the
-  rules that style its values searched. It says the values below were checked
-  from the code only.
+- If no page could be opened, the second line names each browser toolset tried,
+  by name, and what came of it, or that you have none; then the rules that style
+  its values searched. It says the values below were checked from the code only.
 - A second line that names neither a member opened nor that lookup is not
   filled: do step 6 first.
 - If the members write no value in classes, the second line says so.
@@ -141,16 +140,14 @@ it is written, and what settled it** cannot be ticked without opening the page.
   files; the two newest write it this way* (`ui-consistency:conventions`, *When
   a count is not a convention at all*).
 
-## Eight to twelve items
+## Which positions get a line
 
-- Keep to the positions that carry something: a piece the project shares, a
-  convention with a count behind it, and what must not be copied.
-- **If it will not fit, omit** anything the technology gives for free,
-  anything identical in every page of every kind, and any position where the
-  family has no convention — and say out loud that such a position was
-  omitted.
-- **Keep every position the task changes**: a position the work exists to settle
-  stays on the checklist, as *no convention*, whatever else is omitted.
+- Give a line to every position that carries something: a piece the project
+  shares, a convention with a count behind it, and what must not be copied.
+- **Give a line to every position the task changes, and to every one you counted
+  and found split**: with no convention, the line says so.
+- Give none to what the technology gives for free, and say out loud that such a
+  position was omitted.
 - Keep every state line and every *left out* line. One state line can carry
   states that show the same thing.
 

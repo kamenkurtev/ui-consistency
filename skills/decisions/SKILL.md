@@ -153,15 +153,9 @@ something other work uses. Ask once, with the numbers and a proposal.
 
 ## A named reference does not carry its own drift
 
-*"Make it like the orders page."* Orders has the right shape, and it writes its
-own error box, because it was built before the shared helper existed.
-
-- **It settles** which roles the page has, their order, what each shows and how
-  it behaves — what *like that one* means. The same split as a design
-  (`../design/reading.md`).
-- **It does not settle** whether to reach for a shared piece. Where it
-  hand-writes what the project has a piece for, use the piece, and add its own
-  way to *not copied*.
+- **Level 3 settles what the page is; level 4 settles which piece fills a
+  role.** Where the named page hand-writes what the project has a piece for, use
+  the piece, and add that page's way to *not copied*.
 - **Say both sides in one line**: *the page you named writes its own error box;
   the shared helper is used by 3 of 4 — I used the shared helper.*
 - Asking for the reference's way is level 1; deciding it for good is level 2.
