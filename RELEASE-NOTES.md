@@ -7,6 +7,21 @@ new version is released, not on every merge, and each version below is tagged
 
 ## Unreleased
 
+### finding-patterns
+
+- **The agent is now told to write your theme's value in the checklist, not the
+  number the page it follows has typed in.** The checklist is what the new page
+  is written from, so a number copied there ended up in the page. The number
+  stays beside the theme's value, and a line says when your theme has none.
+  `adjusting` asks for the same on a small change. (#521)
+
+### verifying
+
+- **The check now looks up numbers typed into the checklist itself.** It
+  compared the page with the checklist, so a number written in both passed. If
+  your theme has a value for that number, the check reports the page and
+  corrects the line. (#521)
+
 ## v1.12.0 (2026-12-23)
 
 The agent follows the project the same way, with less loaded for the job: one set

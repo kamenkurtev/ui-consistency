@@ -92,7 +92,10 @@ below are more than any checklist carries. Read the repository the way
   silent.
 - **A line of the checklist you have reason to doubt** — a count that does not
   match what you see: recount it the same way. Report a wrong line as a
-  correction of the checklist, never as a deviation of the page.
+  correction of the checklist, not as a deviation of the page.
+  - If a line writes a literal the theme has an entry for, it is wrong whatever
+    its count: correct it to name the entry. If the page writes the literal too,
+    report that as a deviation.
 - **What a comparison below sends you to look up**: the theme that renders
   each value, the stylesheets the page loads and the classes it uses, the shared
   pieces it reuses.
@@ -174,8 +177,11 @@ Beyond the items, compare the same regions:
 - **the words the user reads**: the project's string wherever one already says
   the same thing, one name for one thing across the page, and a form of words
   the project's pages already show used only for the meaning it has there;
-- **values through the theme**, not literals — a literal that matches what a
-  design showed included (`../design/reading.md`);
+- **values through the theme**, not literals — one that matches what a design
+  showed (`../design/reading.md`), or what the checklist's own line writes,
+  included: look each literal up in the theme that applies;
+- **a value its checklist line records as having no theme entry** is not a
+  deviation where the theme that applies has none;
 - **a design's value its checklist line records as agreed** — a new entry, or
   another entry at a position — is not a deviation, on the base or off it;
 - **every value that names a theme entry exists in the theme that applies** —

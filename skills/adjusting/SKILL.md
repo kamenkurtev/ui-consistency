@@ -148,6 +148,8 @@ reference — and the theme entries it uses.
 - **A line that cites a reference copies what the reference writes there from
   its file**, naming the file and the place — every property at that position,
   never a summary from memory.
+- If the reference writes a value by hand that the theme has an entry for, the
+  line gives the entry as what the page writes, with the value beside it.
 - **Write it to a file outside the working copy**, in a newly created directory
   in the scratch location the harness gives, or in the system's temporary
   directory; say its path in one line, and delete it once the change has passed
