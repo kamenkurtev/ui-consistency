@@ -70,7 +70,7 @@ rendered: orders opened, with its filter pane open, in light and dark — none
       over the 4 members' page files)
 - [ ] open row — marked the way shipments marks it (the mechanism), as asked,
       src/pages/shipments/page, where a row is marked open; with the theme's
-      pale tint the other 3 use (the values), the majority, 3 of 4
+      pale tint, #eef4ff, the other 3 use (the values), the majority, 3 of 4
 - [ ] while a filter applies — the shared toggle shows *on* and the rows narrow;
       reached by choosing a status; kept in the address, so a reload keeps it —
       10 of 14
@@ -80,8 +80,11 @@ rendered: orders opened, with its filter pane open, in light and dark — none
 - [ ] submit — the shared button, full-width, in the content area — the majority,
       3 of 4 across 4 files
 - [ ] request failure — the shared error helper, not a new message box — 3 of 4
-- [ ] colour and spacing through the theme, on its base of 4; no literal — the
-      majority, 4 of 4, 4 files
+- [ ] toolbar to rows — a gap of the theme's medium spacing, 16; 2 of the 4
+      write the number by hand — the majority, 4 of 4, 4 files
+- [ ] search field — 260 wide, no theme entry — the majority, 3 of 4, 3 files
+- [ ] every other colour and spacing through the theme, on its base of 4; no
+      literal — the majority, 4 of 4, 4 files
 - [ ] not copied from orders: its title text, a margin none of the other 3
       has, and its own error box — the project has a shared error helper
 - [ ] left out: the export action the 4 members have — the person: *returns
@@ -103,6 +106,13 @@ it is written, and what settled it** cannot be ticked without opening the page.
 - **Each count carries its search**: the exact names, and the files it ran over,
   so a checker can count it again the same way. A search that served several
   lines is written once, under them.
+- **Record each value by the theme's entry for that kind of value, with the
+  value beside it** — *padded with the theme's medium spacing, 20*: the page is
+  written from this line.
+- If the reference or the members write that value by hand, record the entry all
+  the same: what settled the value does not settle how it is written.
+- If the theme that applies has no entry for a value, record the value and say
+  so on the line — *260 wide, no theme entry*.
 - **One source for each claim.** Where two precedents could settle a position,
   cite the one that did.
 - **A line that rests on a reference names its file and the place in it**, so a
