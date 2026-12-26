@@ -9,18 +9,18 @@ new version is released, not on every merge, and each version below is tagged
 
 ### finding-patterns
 
-- **New pages take their spacing and colours from your theme, even when the page
-  they follow has the numbers typed in.** The checklist the agent writes from
-  copied the number, so the page did too. It now names the theme's value, with
-  the number beside it, and says when the theme has none. `adjusting` does the
-  same for small changes. (#521)
+- **The agent is now told to write your theme's value in the checklist, not the
+  number the page it follows has typed in.** The checklist is what the new page
+  is written from, so a number copied there ended up in the page. The number
+  stays beside the theme's value, and a line says when your theme has none.
+  `adjusting` asks for the same on a small change. (#521)
 
 ### verifying
 
-- **A number typed into the checklist itself is now caught.** The check compared
-  the page with the checklist, so a number written in both passed. It now looks
-  the number up in your theme, and reports it when the theme has a value for it.
-  (#521)
+- **The check now looks up numbers typed into the checklist itself.** It
+  compared the page with the checklist, so a number written in both passed. If
+  your theme has a value for that number, the check reports the page and
+  corrects the line. (#521)
 
 ## v1.12.0 (2026-12-23)
 
